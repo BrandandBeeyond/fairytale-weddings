@@ -1,5 +1,10 @@
 import HeaderAbout from "@/components/layout/HeaderAbout";
 import FooterAbout from "@/components/layout/FooterAbout";
+import BlogEnhancer from "@/components/blog/BlogEnhancer";
+import RitualTabs from "@/components/blog/RitualTabs";
+import { Stats, Split, SectionTitle, Cards, Marquee, CtaBand, Related } from "@/components/blog/BlogParts";
+import { CheckList, Chips, RouteMap } from "@/components/blog/DestinationParts";
+import "@/components/blog/destination-extras.css";
 
 export default function DestinationWeddingsPage() {
   return (
@@ -90,280 +95,228 @@ export default function DestinationWeddingsPage() {
               </div>
             </div>
           </section>
-          <div className="container-fluid position-relative t-up z-up">
-            <h2 className="text-center mb-5 text-white">
-              Why Choose Touchwood Bliss for Your Destination Wedding
-            </h2>
-            <div className="row justify-content-center gy-4">
-              <div className="col-lg-6">
-                <div
-                  className="card supercard dflex flex-row align-items-center gap-4 px-5 py-4"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-offset="100"
-                >
-                  <span>
-                    <strong>Scenic Mountain Wedding Venue</strong>
-                    <br />
-                    {
-                      " Celebrate your wedding surrounded by panoramic views of the Sahyadri mountains. The natural backdrop creates breathtaking moments for your pheras and wedding photography."
-                    }
-                  </span>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div
-                  className="card supercard dflex flex-row align-items-center gap-4 px-5 py-4"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-offset="120"
-                >
-                  <span>
-                    <strong>Perfect Destination Wedding Near Mumbai</strong>
-                    <br />
-                    {
-                      " Located in Igatpuri, just 2.5–3 hours from Mumbai, the venue offers a peaceful destination experience without the hassle of long travel for your guests."
-                    }
-                  </span>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div
-                  className="card supercard dflex flex-row align-items-center gap-4 px-5 py-4"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-offset="140"
-                >
-                  <span>
-                    <strong>{"Elegant Wedding Lawns & Banquets"}</strong>
-                    <br />
-                    {
-                      " From vibrant haldi ceremonies to grand receptions, our beautifully designed lawns and banquet spaces can host every wedding function seamlessly."
-                    }
-                  </span>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div
-                  className="card supercard dflex flex-row align-items-center gap-4 px-5 py-4"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-offset="160"
-                >
-                  <span>
-                    <strong>{"Pure Vegetarian & Jain Friendly Weddings"}</strong>
-                    <br />
-                    {
-                      " Touchwood Bliss specializes in pure vegetarian and Jain wedding celebrations, making it a preferred wedding destination for families who value tradition and sattvik hospitality."
-                    }
-                  </span>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div
-                  className="card supercard dflex flex-row align-items-center gap-4 px-5 py-4"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-offset="180"
-                >
-                  <span>
-                    <strong>{"Guest Stay & Celebration Together"}</strong>
-                    <br />
-                    {
-                      " With comfortable accommodations available for guests, families can celebrate multiple wedding functions together in a relaxed destination setting."
-                    }
-                  </span>
-                </div>
-              </div>
+
+          {/* Everything above this line is your original banner, intro and mountain banner, unchanged. */}
+          <div className="tbw-blog">
+            <BlogEnhancer />
+
+            <div className="tbw-flat">
+              <Stats
+                items={[
+                  { value: 4.8, decimals: 1, suffix: "/5", label: "Google rating" },
+                  { value: 13000, suffix: "+", label: "Google reviews" },
+                  { value: 600, suffix: "+", label: "WedMeGood reviews" },
+                  { value: 300, suffix: "+", label: "WeddingWire reviews" },
+                ]}
+              />
             </div>
+
+            {/* ---------- why choose ---------- */}
+            <section className="tbw-section">
+              <SectionTitle eyebrow="Five reasons" title="Why Choose Touchwood Bliss for Your Destination Wedding" />
+              <Cards
+                items={[
+                  {
+                    title: "Scenic Mountain Wedding Venue",
+                    text: "Celebrate your wedding surrounded by panoramic views of the Sahyadri mountains. The natural backdrop creates breathtaking moments for your pheras and wedding photography.",
+                  },
+                  {
+                    title: "Perfect Destination Wedding Near Mumbai",
+                    text: "Located in Igatpuri, just 2.5–3 hours from Mumbai, the venue offers a peaceful destination experience without the hassle of long travel for your guests.",
+                  },
+                  {
+                    title: "Elegant Wedding Lawns & Banquets",
+                    text: "From vibrant haldi ceremonies to grand receptions, our beautifully designed lawns and banquet spaces can host every wedding function seamlessly.",
+                  },
+                  {
+                    title: "Pure Vegetarian & Jain Friendly Weddings",
+                    text: "Touchwood Bliss specializes in pure vegetarian and Jain wedding celebrations, making it a preferred wedding destination for families who value tradition and sattvik hospitality.",
+                  },
+                  {
+                    title: "Guest Stay & Celebration Together",
+                    text: "With comfortable accommodations available for guests, families can celebrate multiple wedding functions together in a relaxed destination setting.",
+                  },
+                ]}
+              />
+            </section>
+
+            {/* ---------- rituals ---------- */}
+            <section className="tbw-section" style={{ background: "#fff4f4" }}>
+              <SectionTitle eyebrow="Every function" title="Celebrate Every Wedding Ritual Beautifully" />
+              <RitualTabs
+                items={[
+                  {
+                    title: "Haldi Ceremony",
+                    icon: "sun",
+                    text: "Bright morning celebrations filled with flowers, music, and happiness.",
+                    image: "/assets/img/gallery/haldi/haldi9.webp",
+                  },
+                  {
+                    title: "Mehendi Celebration",
+                    icon: "leaf",
+                    text: "Colorful gatherings where family and friends enjoy music, art, and joyful conversations.",
+                    image: "/assets/img/gallery/sangeet/sangeet4.webp",
+                  },
+                  {
+                    title: "Sangeet Night",
+                    icon: "music",
+                    text: "An evening of dance, music, and celebration under the stars.",
+                    image: "/assets/img/gallery/sangeet/sangeet2.webp",
+                  },
+                  {
+                    title: "Wedding Ceremony",
+                    icon: "flame",
+                    text: "Sacred pheras surrounded by mountains, nature, and blessings.",
+                    image: "/assets/img/gallery/wedding/wedding7.webp",
+                  },
+                  {
+                    title: "Grand Reception",
+                    icon: "spark",
+                    text: "An elegant evening where families celebrate the beginning of a new journey.",
+                    image: "/assets/img/gallery/reception/rec5.webp",
+                  },
+                ]}
+              />
+            </section>
+
+            {/* ---------- venue surrounded by nature ---------- */}
+            <Split
+              image="/assets/img/farmside.jpg"
+              alt="Wedding lawn with seating and the mountains behind at Touchwood Bliss"
+              eyebrow="The setting"
+              title="A Wedding Venue Surrounded by Nature"
+              caption="Lawns with a mountain view"
+            >
+              <p>
+                Unlike traditional banquet halls, Touchwood Bliss offers a wedding experience where nature
+                becomes part of the celebration.
+              </p>
+              <CheckList
+                title="Couples love this venue for:"
+                items={[
+                  "Stunning mountain views",
+                  "Fresh air and peaceful surroundings",
+                  "Beautiful outdoor lawns for wedding ceremonies",
+                  "Spacious settings for photography and celebrations",
+                  "A calm and spiritual environment perfect for sacred rituals",
+                ]}
+              />
+              <p>It is a place where weddings feel soulful and meaningful.</p>
+            </Split>
+
+            {/* ---------- location ---------- */}
+            <section className="tbw-section" style={{ background: "#fff4f4" }}>
+              <div className="tbw-wrap">
+                <div className="tbw-split tbw-split--flip">
+                  <div className="tbw-split__media tbw-reveal tbw-reveal--right" style={{ padding: 0 }}>
+                    <RouteMap />
+                  </div>
+                  <div className="tbw-reveal tbw-reveal--left">
+                    <span className="tbw-eyebrow">Getting here</span>
+                    <h2 className="tbw-h2">Convenient Location for Guests</h2>
+                    <p>One of the biggest advantages of hosting your wedding in Igatpuri is accessibility.</p>
+                    <Chips
+                      title="Touchwood Bliss is easily reachable from:"
+                      items={["Mumbai", "Thane", "Navi Mumbai", "Pune", "Nashik"]}
+                    />
+                    <p>
+                      Guests can enjoy a destination wedding experience without long travel, making it ideal
+                      for families planning weddings near Mumbai.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* ---------- intimate and grand ---------- */}
+            <Split
+              image="/assets/img/venuedecor.jpg"
+              alt="Floral mandap with chairs facing the mountains at Touchwood Bliss"
+              eyebrow="Any guest list"
+              title="Perfect for Intimate & Grand Destination Weddings"
+              caption="Flexible spaces"
+              flip
+            >
+              <p>
+                Whether you are planning a close family celebration or a grand wedding event, Touchwood Bliss
+                offers flexible spaces and arrangements for your special day.
+              </p>
+              <CheckList
+                title="Families choose this venue for:"
+                items={[
+                  "Destination weddings near Mumbai",
+                  "Mountain weddings in Igatpuri",
+                  "Pure vegetarian wedding celebrations",
+                  "Jain weddings and cultural ceremonies",
+                  "Nature-inspired wedding experiences",
+                ]}
+              />
+              <p>Every wedding here becomes a beautiful story of love, blessings, and togetherness.</p>
+            </Split>
+
+            <section className="tbw-section">
+              <SectionTitle eyebrow="Moments" title="A glimpse of Touchwood Bliss" />
+              <Marquee
+                images={[
+                  { src: "/assets/img/slider1.jpeg", alt: "Guests celebrating beside the pool" },
+                  { src: "/assets/img/tentlawn.jpg", alt: "Fairy-lit lawn aisle at night" },
+                  { src: "/assets/img/slider3.jpeg", alt: "Couple under a sunflower arch" },
+                  { src: "/assets/img/reception.jpg", alt: "Couple entering their reception under string lights" },
+                  { src: "/assets/img/poolsidelawn.jpg", alt: "Poolside lawn stage with a carved backdrop" },
+                  { src: "/assets/img/slider4.jpeg", alt: "Floral stage by the pool with mountains behind" },
+                  { src: "/assets/img/slider2.jpeg", alt: "Sunflower mandap on the lawn" },
+                  { src: "/assets/img/venuebanner.jpg", alt: "Pastel floral mandap with hills behind it" },
+                ]}
+              />
+            </section>
+
+            {/* ---------- closing ---------- */}
+            <section className="tbw-section">
+              <div className="tbw-narrow tbw-note tbw-reveal">
+                <span className="tbw-eyebrow">Your day</span>
+                <h2 className="tbw-h2">Plan Your Dream Wedding Near Mumbai</h2>
+                <p>
+                  If you are searching for the best wedding resort near Mumbai, Touchwood Bliss offers the
+                  perfect combination of nature, celebration, and heartfelt hospitality.
+                </p>
+                <p>
+                  Our team helps you create a seamless wedding experience so that you can focus on what truly
+                  matters — celebrating your new journey with the people you love.
+                </p>
+              </div>
+            </section>
+
+            <section className="tbw-section">
+              <CtaBand
+                title="Start Your Wedding Journey With Us"
+                text="Your wedding deserves a destination that reflects the beauty of your love story. Celebrate your special day amidst mountains, nature, and heartfelt celebrations at Touchwood Bliss, Igatpuri. Enquire Now to Check Availability for Your Wedding Date. Begin your forever in a place where memories are crafted with love."
+              />
+            </section>
+
+            <section className="tbw-section">
+              <SectionTitle eyebrow="Keep reading" title="More wedding guides" />
+              <Related
+                items={[
+                  {
+                    href: "/best-mountain-wedding-resort-near-mumbai",
+                    title: "Best mountain wedding resort near Mumbai",
+                    image: "/assets/img/weddings/weddingbanner.webp",
+                  },
+                  {
+                    href: "/igatpuri-vs-goa-destination-wedding-near-mumbai",
+                    title: "Why couples are choosing Igatpuri over Goa for destination weddings",
+                    image: "/assets/img/slider1.jpeg",
+                  },
+                  {
+                    href: "/dos-and-donts-of-planning-a-destination-wedding",
+                    title: "Dos and don’ts of planning a destination wedding",
+                    image: "/assets/img/slider2.jpeg",
+                  },
+                ]}
+              />
+            </section>
           </div>
-          <section className="wedding-rituals py-5">
-            <div className="container-fluid">
-              <h2 className="text-center mb-5">Celebrate Every Wedding Ritual Beautifully</h2>
-              <div id="weddingCarousel" className="carousel slide" data-bs-ride="carousel">
-                <div className="carousel-inner">
-                  <div className="carousel-item active">
-                    <div className="row align-items-center">
-                      <div className="col-lg-6">
-                        <img
-                          decoding="async"
-                          src="/assets/img/gallery/haldi/haldi9.webp"
-                          className="d-block w-100 rounded"
-                          alt="Haldi Ceremony"
-                          loading="lazy"
-                        />
-                      </div>
-                      <div className="col-lg-6">
-                        <h3>Haldi Ceremony</h3>
-                        <p>Bright morning celebrations filled with flowers, music, and happiness.</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="carousel-item">
-                    <div className="row align-items-center">
-                      <div className="col-lg-6">
-                        <img
-                          decoding="async"
-                          src="/assets/img/gallery/sangeet/sangeet4.webp"
-                          className="d-block w-100 rounded"
-                          alt="Mehendi Celebration"
-                          loading="lazy"
-                        />
-                      </div>
-                      <div className="col-lg-6">
-                        <h3>Mehendi Celebration</h3>
-                        <p>
-                          Colorful gatherings where family and friends enjoy music, art, and joyful
-                          conversations.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="carousel-item">
-                    <div className="row align-items-center">
-                      <div className="col-lg-6">
-                        <img
-                          decoding="async"
-                          src="/assets/img/gallery/sangeet/sangeet2.webp"
-                          className="d-block w-100 rounded"
-                          alt="Sangeet Night"
-                          loading="lazy"
-                        />
-                      </div>
-                      <div className="col-lg-6">
-                        <h3>Sangeet Night</h3>
-                        <p>An evening of dance, music, and celebration under the stars.</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="carousel-item">
-                    <div className="row align-items-center">
-                      <div className="col-lg-6">
-                        <img
-                          decoding="async"
-                          src="/assets/img/gallery/wedding/wedding7.webp"
-                          className="d-block w-100 rounded"
-                          alt="Wedding Ceremony"
-                          loading="lazy"
-                        />
-                      </div>
-                      <div className="col-lg-6">
-                        <h3>Wedding Ceremony</h3>
-                        <p>Sacred pheras surrounded by mountains, nature, and blessings.</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="carousel-item">
-                    <div className="row align-items-center">
-                      <div className="col-lg-6">
-                        <img
-                          decoding="async"
-                          src="/assets/img/gallery/reception/rec5.webp"
-                          className="d-block w-100 rounded"
-                          alt="Grand Reception"
-                          loading="lazy"
-                        />
-                      </div>
-                      <div className="col-lg-6">
-                        <h3>Grand Reception</h3>
-                        <p>An elegant evening where families celebrate the beginning of a new journey.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <button
-                  className="carousel-control-prev"
-                  type="button"
-                  data-bs-target="#weddingCarousel"
-                  data-bs-slide="prev"
-                >
-                  <span className="carousel-control-prev-icon" />
-                </button>{" "}
-                <button
-                  className="carousel-control-next"
-                  type="button"
-                  data-bs-target="#weddingCarousel"
-                  data-bs-slide="next"
-                >
-                  <span className="carousel-control-next-icon" />
-                </button>
-              </div>
-            </div>
-          </section>
-          <section className="wedding-blog py-5">
-            <div className="container-fluid">
-              <div className="row justify-content-center">
-                <div className="col-lg-10">
-                  <h2 className="mb-4">A Wedding Venue Surrounded by Nature</h2>
-                  <p>
-                    Unlike traditional banquet halls, Touchwood Bliss offers a wedding experience where nature
-                    becomes part of the celebration.
-                  </p>
-                  <p>
-                    <strong>Couples love this venue for:</strong>
-                  </p>
-                  <ul>
-                    <li>Stunning mountain views</li>
-                    <li>Fresh air and peaceful surroundings</li>
-                    <li>Beautiful outdoor lawns for wedding ceremonies</li>
-                    <li>Spacious settings for photography and celebrations</li>
-                    <li>A calm and spiritual environment perfect for sacred rituals</li>
-                  </ul>
-                  <p>It is a place where weddings feel soulful and meaningful.</p>
-                  <h2 className="mt-5 mb-4">Convenient Location for Guests</h2>
-                  <p>One of the biggest advantages of hosting your wedding in Igatpuri is accessibility.</p>
-                  <p>
-                    <strong>Touchwood Bliss is easily reachable from:</strong>
-                  </p>
-                  <ul>
-                    <li>Mumbai</li>
-                    <li>Thane</li>
-                    <li>Navi Mumbai</li>
-                    <li>Pune</li>
-                    <li>Nashik</li>
-                  </ul>
-                  <p>
-                    Guests can enjoy a destination wedding experience without long travel, making it ideal for
-                    families planning weddings near Mumbai.
-                  </p>
-                  <h2 className="mt-5 mb-4">{"Perfect for Intimate & Grand Destination Weddings"}</h2>
-                  <p>
-                    Whether you are planning a close family celebration or a grand wedding event, Touchwood
-                    Bliss offers flexible spaces and arrangements for your special day.
-                  </p>
-                  <p>
-                    <strong>Families choose this venue for:</strong>
-                  </p>
-                  <ul>
-                    <li>Destination weddings near Mumbai</li>
-                    <li>Mountain weddings in Igatpuri</li>
-                    <li>Pure vegetarian wedding celebrations</li>
-                    <li>Jain weddings and cultural ceremonies</li>
-                    <li>Nature-inspired wedding experiences</li>
-                  </ul>
-                  <p>Every wedding here becomes a beautiful story of love, blessings, and togetherness.</p>
-                  <h2 className="mt-5 mb-4">Plan Your Dream Wedding Near Mumbai</h2>
-                  <p>
-                    If you are searching for the best wedding resort near Mumbai, Touchwood Bliss offers the
-                    perfect combination of nature, celebration, and heartfelt hospitality.
-                  </p>
-                  <p>
-                    Our team helps you create a seamless wedding experience so that you can focus on what
-                    truly matters — celebrating your new journey with the people you love.
-                  </p>
-                  <h2 className="mt-5 mb-4">Start Your Wedding Journey With Us</h2>
-                  <p>
-                    {
-                      "Your wedding deserves a destination that reflects the beauty of your love story. Celebrate your special day amidst mountains, nature, and heartfelt celebrations at "
-                    }
-                    <strong>Touchwood Bliss, Igatpuri.</strong>
-                  </p>
-                  <p className="fw-bold">Enquire Now to Check Availability for Your Wedding Date.</p>
-                  <p>Begin your forever in a place where memories are crafted with love.</p>
-                </div>
-              </div>
-            </div>
-          </section>
+
           <div className="whatsapp">
             <a
               href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"

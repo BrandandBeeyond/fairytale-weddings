@@ -160,7 +160,14 @@ export function Quote({ text, by }) {
   return (
     <section className="tbw-quote tbw-reveal">
       <blockquote>{text}</blockquote>
-      <cite>{by}</cite>
+      <cite>
+        {by.split(/\s*&\s*/).map((part, i) => (
+          <span key={i}>
+            {i > 0 && <span className="tbw-amp">&amp;</span>}
+            {part}
+          </span>
+        ))}
+      </cite>
     </section>
   );
 }
