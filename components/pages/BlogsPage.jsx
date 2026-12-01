@@ -17,6 +17,36 @@ export default function BlogsPage() {
               <div className="row mt-5">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img decoding="async" src="/assets/img/tentlawn.jpg" className="card-img-top object-fit-cover" style={{ height: "300px" }} alt="Winter Wedding Decor Ideas for a Magical Celebration" loading="lazy" />
+                    <div className="card-body bg-transparent">
+                      <h5 className="card-title">Winter Wedding D&eacute;cor Ideas for a Magical Celebration</h5>
+                      <p className="card-text text-muted">Fairy lights, warm palettes, marigolds and cosy corners. Winter wedding decor ideas that work beautifully with the hills of Igatpuri.</p>
+                      <a href="/winter-wedding-decor-ideas-for-a-magical-celebration" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img decoding="async" src="/assets/img/blogs/bridal-villa-1.jpg" className="card-img-top object-fit-cover" style={{ height: "300px" }} alt="Bridal Villa at Touchwood Bliss Igatpuri" loading="lazy" />
+                    <div className="card-body bg-transparent">
+                      <h5 className="card-title">Give Your Bride a Special Beginning at the Bridal Villa at Touchwood Bliss</h5>
+                      <p className="card-text text-muted">A calm, nature-led space for the bride and her family, with a bridal closet, bathtub and room for her closest people.</p>
+                      <a href="/give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img decoding="async" src="/assets/img/blogs/guest-stay-1.jpg" className="card-img-top object-fit-cover" style={{ height: "300px" }} alt="Wedding guest accommodation at Touchwood Bliss" loading="lazy" />
+                    <div className="card-body bg-transparent">
+                      <h5 className="card-title">Wedding Accommodation: How to Make Your Guests Feel at Home</h5>
+                      <p className="card-text text-muted">Glamping tents, courtyard villas and Farmsyde villa rooms, plus simple tips to keep every guest comfortable.</p>
+                      <a href="/wedding-accommodation-how-to-make-your-guests-feel-at-home" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img decoding="async" src="/assets/img/farmside.jpg" className="card-img-top object-fit-cover" style={{ height: "300px" }} alt="Monsoon Wedding Resort in Igatpuri" loading="lazy" />
                     <div className="card-body bg-transparent">
                       <h5 className="card-title">Monsoon Wedding Resort in Igatpuri: Rain, Mist and a Wedding to Remember</h5>
