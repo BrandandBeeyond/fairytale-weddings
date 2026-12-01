@@ -32,6 +32,9 @@ import SayIDoInTheBeautifulHillsOfTouchwoodBlissPage from "./SayIDoInTheBeautifu
 import MakeThisWeddingSeasonUnforgettableTouchwoodBlissResortIgatpuriPage from "./MakeThisWeddingSeasonUnforgettableTouchwoodBlissResortIgatpuriPage";
 import YourDreamWeddingAwaitsCelebrateThisSeasonAtTouchwoodBlissPage from "./YourDreamWeddingAwaitsCelebrateThisSeasonAtTouchwoodBlissPage";
 import MonsoonWeddingResortInIgatpuriTouchwoodBlissPage from "./MonsoonWeddingResortInIgatpuriTouchwoodBlissPage";
+import WinterWeddingDecorIdeasForAMagicalCelebrationPage from "./WinterWeddingDecorIdeasForAMagicalCelebrationPage";
+import GiveYourBrideASpecialBeginningAtTheBridalVillaPage from "./GiveYourBrideASpecialBeginningAtTheBridalVillaPage";
+import WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage from "./WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage";
 import IgatpuriVsGoaDestinationWeddingNearMumbaiPage from "./IgatpuriVsGoaDestinationWeddingNearMumbaiPage";
 
 export const PAGE_COMPONENTS = {
@@ -66,5 +69,8 @@ export const PAGE_COMPONENTS = {
   "make-this-wedding-season-unforgettable-touchwood-bliss-resort-igatpuri": MakeThisWeddingSeasonUnforgettableTouchwoodBlissResortIgatpuriPage,
   "your-dream-wedding-awaits-celebrate-this-season-at-touchwood-bliss": YourDreamWeddingAwaitsCelebrateThisSeasonAtTouchwoodBlissPage,
   "monsoon-wedding-resort-in-igatpuri-touchwood-bliss": MonsoonWeddingResortInIgatpuriTouchwoodBlissPage,
+  "winter-wedding-decor-ideas-for-a-magical-celebration": WinterWeddingDecorIdeasForAMagicalCelebrationPage,
+  "give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss": GiveYourBrideASpecialBeginningAtTheBridalVillaPage,
+  "wedding-accommodation-how-to-make-your-guests-feel-at-home": WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage,
   "igatpuri-vs-goa-destination-wedding-near-mumbai": IgatpuriVsGoaDestinationWeddingNearMumbaiPage,
 };

@@ -1,0 +1,23 @@
+[1mdiff --git a/components/pages/index.js b/components/pages/index.js[m
+[1mindex 2cf64c9..3f6fd66 100644[m
+[1m--- a/components/pages/index.js[m
+[1m+++ b/components/pages/index.js[m
+[36m@@ -32,6 +32,9 @@[m [mimport SayIDoInTheBeautifulHillsOfTouchwoodBlissPage from "./SayIDoInTheBeautifu[m
+ import MakeThisWeddingSeasonUnforgettableTouchwoodBlissResortIgatpuriPage from "./MakeThisWeddingSeasonUnforgettableTouchwoodBlissResortIgatpuriPage";[m
+ import YourDreamWeddingAwaitsCelebrateThisSeasonAtTouchwoodBlissPage from "./YourDreamWeddingAwaitsCelebrateThisSeasonAtTouchwoodBlissPage";[m
+ import MonsoonWeddingResortInIgatpuriTouchwoodBlissPage from "./MonsoonWeddingResortInIgatpuriTouchwoodBlissPage";[m
+[32m+[m[32mimport WinterWeddingDecorIdeasForAMagicalCelebrationPage from "./WinterWeddingDecorIdeasForAMagicalCelebrationPage";[m
+[32m+[m[32mimport GiveYourBrideASpecialBeginningAtTheBridalVillaPage from "./GiveYourBrideASpecialBeginningAtTheBridalVillaPage";[m
+[32m+[m[32mimport WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage from "./WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage";[m
+ import IgatpuriVsGoaDestinationWeddingNearMumbaiPage from "./IgatpuriVsGoaDestinationWeddingNearMumbaiPage";[m
+ [m
+ export const PAGE_COMPONENTS = {[m
+[36m@@ -66,5 +69,8 @@[m [mexport const PAGE_COMPONENTS = {[m
+   "make-this-wedding-season-unforgettable-touchwood-bliss-resort-igatpuri": MakeThisWeddingSeasonUnforgettableTouchwoodBlissResortIgatpuriPage,[m
+   "your-dream-wedding-awaits-celebrate-this-season-at-touchwood-bliss": YourDreamWeddingAwaitsCelebrateThisSeasonAtTouchwoodBlissPage,[m
+   "monsoon-wedding-resort-in-igatpuri-touchwood-bliss": MonsoonWeddingResortInIgatpuriTouchwoodBlissPage,[m
+[32m+[m[32m  "winter-wedding-decor-ideas-for-a-magical-celebration": WinterWeddingDecorIdeasForAMagicalCelebrationPage,[m
+[32m+[m[32m  "give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss": GiveYourBrideASpecialBeginningAtTheBridalVillaPage,[m
+[32m+[m[32m  "wedding-accommodation-how-to-make-your-guests-feel-at-home": WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage,[m
+   "igatpuri-vs-goa-destination-wedding-near-mumbai": IgatpuriVsGoaDestinationWeddingNearMumbaiPage,[m
+ };[m
