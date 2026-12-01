@@ -1,11 +1,3 @@
-// Shrinks the big photos in public/assets/img and public/gallery IN PLACE.
-// Same file names and formats, so no page needs to change. Typically cuts 70-90% of the weight.
-//
-//   node scripts/optimize-images.mjs --dry     list what would change, touch nothing
-//   node scripts/optimize-images.mjs           optimize
-//   options: --max=1920 (max width)  --quality=76  --min-kb=150  --png-lossy
-//
-// Safe to run again: files that are already small are skipped. Git keeps your originals.
 import fs from "fs";
 import path from "path";
 
