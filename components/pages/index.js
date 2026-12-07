@@ -37,6 +37,8 @@ import GiveYourBrideASpecialBeginningAtTheBridalVillaPage from "./GiveYourBrideA
 import WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage from "./WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage";
 import IgatpuriVsGoaDestinationWeddingNearMumbaiPage from "./IgatpuriVsGoaDestinationWeddingNearMumbaiPage";
 
+import CulturalTraditionalWeddingsAtTouchwoodBlissPage from "./CulturalTraditionalWeddingsAtTouchwoodBlissPage";
+import ResortWeddingVsCityWeddingTouchwoodBlissPage from "./ResortWeddingVsCityWeddingTouchwoodBlissPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -73,4 +75,6 @@ export const PAGE_COMPONENTS = {
   "give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss": GiveYourBrideASpecialBeginningAtTheBridalVillaPage,
   "wedding-accommodation-how-to-make-your-guests-feel-at-home": WeddingAccommodationHowToMakeYourGuestsFeelAtHomePage,
   "igatpuri-vs-goa-destination-wedding-near-mumbai": IgatpuriVsGoaDestinationWeddingNearMumbaiPage,
+  "cultural-traditional-weddings-at-touchwood-bliss": CulturalTraditionalWeddingsAtTouchwoodBlissPage,
+  "resort-wedding-vs-city-wedding-touchwood-bliss": ResortWeddingVsCityWeddingTouchwoodBlissPage,
 };

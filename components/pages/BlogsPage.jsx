@@ -17,6 +17,26 @@ export default function BlogsPage() {
               <div className="row mt-5">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/weddings/mahawedding.jpg" alt="How to Host a Wedding That Reflects Both Families' Cultures and Traditions" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">How to Host a Wedding That Reflects Both Families&apos; Cultures and Traditions</h5>
+                      <p className="card-text text-muted">Blend two families&apos; rituals, food and ceremonies at Touchwood Bliss, a destination wedding resort in Igatpuri near Mumbai.</p>
+                      <a href="/cultural-traditional-weddings-at-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/blog1.jpg" alt="Resort Wedding vs Traditional City Wedding: Why Touchwood Bliss Is the Perfect Destination" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Resort Wedding vs Traditional City Wedding: Why Touchwood Bliss Is the Perfect Destination</h5>
+                      <p className="card-text text-muted">Compare a city banquet with a resort wedding at Touchwood Bliss, a luxury wedding venue near Mumbai and Nashik.</p>
+                      <a href="/resort-wedding-vs-city-wedding-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img decoding="async" src="/assets/img/tentlawn.jpg" className="card-img-top object-fit-cover" style={{ height: "300px" }} alt="Winter Wedding Decor Ideas for a Magical Celebration" loading="lazy" />
                     <div className="card-body bg-transparent">
                       <h5 className="card-title">Winter Wedding D&eacute;cor Ideas for a Magical Celebration</h5>
