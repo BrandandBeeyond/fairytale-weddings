@@ -1,5 +1,6 @@
 import HeaderAbout from "@/components/layout/HeaderAbout";
 import FooterAbout from "@/components/layout/FooterAbout";
+import BlogPager from "@/components/blog/BlogPager";
 
 export default function BlogsPage() {
   return (
@@ -14,7 +15,7 @@ export default function BlogsPage() {
           </section>
           <section className="sec-padding position-relative abtigt">
             <div className="container-fluid">
-              <div className="row mt-5">
+              <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/weddings/mahawedding.jpg" alt="How to Host a Wedding That Reflects Both Families' Cultures and Traditions" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
@@ -601,6 +602,7 @@ export default function BlogsPage() {
                   </div>
                 </div>
               </div>
+              <BlogPager targetId="blog-grid" perPage={6} />
             </div>
           </section>
           <div className="whatsapp">
