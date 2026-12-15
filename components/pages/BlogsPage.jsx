@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/1.webp" alt="NRI Wedding in India: How to Plan a Destination Wedding at Touchwood Bliss From Abroad" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">NRI Wedding in India: How to Plan a Destination Wedding at Touchwood Bliss From Abroad</h5>
+                      <p className="card-text text-muted">Planning an NRI wedding in India? Plan it from abroad at Touchwood Bliss, Igatpuri near Mumbai: timeline, checklist, stay and pure veg food.</p>
+                      <a href="/nri-destination-wedding-in-india-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/blogs/bridal-villa-3.jpg" alt="Why Choose Touchwood Bliss as Your Destination Wedding Resort Near Mumbai" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Why Choose Touchwood Bliss as Your Destination Wedding Resort Near Mumbai</h5>
