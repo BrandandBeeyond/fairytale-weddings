@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/weddings/winterwedding.jpg" alt="Best Time for a Destination Wedding Near Mumbai: A Month-by-Month Guide to Igatpuri" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Best Time for a Destination Wedding Near Mumbai: A Month-by-Month Guide to Igatpuri</h5>
+                      <p className="card-text text-muted">When is the best time for a destination wedding near Mumbai? A month-by-month Igatpuri guide to winter, summer and monsoon weddings at Touchwood Bliss.</p>
+                      <a href="/best-time-for-destination-wedding-near-mumbai-igatpuri" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/1.webp" alt="NRI Wedding in India: How to Plan a Destination Wedding at Touchwood Bliss From Abroad" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">NRI Wedding in India: How to Plan a Destination Wedding at Touchwood Bliss From Abroad</h5>

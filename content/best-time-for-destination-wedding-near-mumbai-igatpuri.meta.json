@@ -1,0 +1,69 @@
+{
+  "title": "Best Time for a Wedding Near Mumbai: Month-by-Month Guide",
+  "description": "When is the best time for a destination wedding near Mumbai? A month-by-month Igatpuri guide to winter, summer and monsoon weddings at Touchwood Bliss.",
+  "keywords": "best time for destination wedding near Mumbai, best month for wedding in Igatpuri, wedding season Igatpuri, monsoon wedding Igatpuri, winter wedding near Mumbai, summer wedding near Mumbai, wedding venue in Igatpuri, wedding resort near Mumbai, destination wedding in Maharashtra, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri, best wedding resort in Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/best-time-for-destination-wedding-near-mumbai-igatpuri"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Best Time for a Destination Wedding Near Mumbai: A Month-by-Month Guide to Igatpuri",
+    "description": "When is the best time for a destination wedding near Mumbai? A month-by-month Igatpuri guide to winter, summer and monsoon weddings at Touchwood Bliss.",
+    "url": "https://touchwoodblissweddings.com/best-time-for-destination-wedding-near-mumbai-igatpuri",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-15T12:00:00+05:30",
+    "modifiedTime": "2026-12-15T12:00:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "best time for wedding",
+      "Igatpuri wedding season",
+      "monsoon wedding",
+      "winter wedding",
+      "Touchwood Bliss"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/weddings/winterwedding.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "A floral mandap and glossy aisle with hills behind at Touchwood Bliss, Igatpuri near Mumbai"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Best Time for a Wedding Near Mumbai: Month-by-Month Guide",
+    "description": "When is the best time for a destination wedding near Mumbai? A month-by-month Igatpuri guide to winter, summer and monsoon weddings at Touchwood Bliss.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/weddings/winterwedding.jpg"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
