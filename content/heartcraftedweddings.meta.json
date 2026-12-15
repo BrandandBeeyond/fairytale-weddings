@@ -2,6 +2,16 @@
   "title": "Heart Crafted Wedding | Touchwood Bliss Weddings",
   "description": "Touchwood Bliss is a serene, pure veg destination wedding resort in Igatpuri, near Mumbai. Host your dream fairytale wedding in the lap of nature.",
   "alternates": {
-    "canonical": "https://touchwoodblissweddings.com/heartcraftedweddings.php"
+    "canonical": "https://touchwoodblissweddings.com/heartcraftedweddings"
+  },
+  "openGraph": {
+    "title": "Heart Crafted Wedding | Touchwood Bliss Weddings",
+    "description": "Touchwood Bliss is a serene, pure veg destination wedding resort in Igatpuri, near Mumbai. Host your dream fairytale wedding in the lap of nature.",
+    "url": "https://touchwoodblissweddings.com/heartcraftedweddings",
+    "type": "website",
+    "siteName": "Touchwood Bliss Weddings",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/footer-logo.png"
+    ]
   }
 }

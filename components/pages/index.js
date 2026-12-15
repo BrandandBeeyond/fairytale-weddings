@@ -39,6 +39,7 @@ import IgatpuriVsGoaDestinationWeddingNearMumbaiPage from "./IgatpuriVsGoaDestin
 
 import CulturalTraditionalWeddingsAtTouchwoodBlissPage from "./CulturalTraditionalWeddingsAtTouchwoodBlissPage";
 import ResortWeddingVsCityWeddingTouchwoodBlissPage from "./ResortWeddingVsCityWeddingTouchwoodBlissPage";
+import WhyChooseTouchwoodBlissBestDestinationWeddingResortPage from "./WhyChooseTouchwoodBlissBestDestinationWeddingResortPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -77,4 +78,5 @@ export const PAGE_COMPONENTS = {
   "igatpuri-vs-goa-destination-wedding-near-mumbai": IgatpuriVsGoaDestinationWeddingNearMumbaiPage,
   "cultural-traditional-weddings-at-touchwood-bliss": CulturalTraditionalWeddingsAtTouchwoodBlissPage,
   "resort-wedding-vs-city-wedding-touchwood-bliss": ResortWeddingVsCityWeddingTouchwoodBlissPage,
+  "why-choose-touchwood-bliss-best-destination-wedding-resort": WhyChooseTouchwoodBlissBestDestinationWeddingResortPage,
 };

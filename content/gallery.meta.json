@@ -2,6 +2,16 @@
   "title": "Gallery | Touchwood Bliss Weddings",
   "description": "Touchwood Bliss is a serene, pure veg destination wedding resort in Igatpuri, near Mumbai. Host your dream fairytale wedding in the lap of nature.",
   "alternates": {
-    "canonical": "https://touchwoodblissweddings.com/gallery.php"
+    "canonical": "https://touchwoodblissweddings.com/gallery"
+  },
+  "openGraph": {
+    "title": "Gallery | Touchwood Bliss Weddings",
+    "description": "Touchwood Bliss is a serene, pure veg destination wedding resort in Igatpuri, near Mumbai. Host your dream fairytale wedding in the lap of nature.",
+    "url": "https://touchwoodblissweddings.com/gallery",
+    "type": "website",
+    "siteName": "Touchwood Bliss Weddings",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/footer-logo.png"
+    ]
   }
 }

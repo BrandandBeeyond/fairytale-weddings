@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/blogs/bridal-villa-3.jpg" alt="Why Choose Touchwood Bliss as Your Destination Wedding Resort Near Mumbai" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Why Choose Touchwood Bliss as Your Destination Wedding Resort Near Mumbai</h5>
+                      <p className="card-text text-muted">Pure veg kitchen, luxury stay, mountain views and every wedding function at one resort. 9 reasons couples choose Touchwood Bliss in Igatpuri.</p>
+                      <a href="/why-choose-touchwood-bliss-best-destination-wedding-resort" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/weddings/mahawedding.jpg" alt="How to Host a Wedding That Reflects Both Families' Cultures and Traditions" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">How to Host a Wedding That Reflects Both Families&apos; Cultures and Traditions</h5>

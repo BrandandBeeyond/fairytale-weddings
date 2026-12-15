@@ -1,0 +1,5 @@
+/* in-text links inside blog copy */
+.tbw-blog .tbw-narrow p a,
+.tbw-blog .tbw-split p a{color:#c2587b;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.tbw-blog .tbw-narrow p a:hover,
+.tbw-blog .tbw-split p a:hover{color:#8f3a58}

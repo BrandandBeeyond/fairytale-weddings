@@ -2,5 +2,18 @@
   "title": "Give Your Bride a Special Beginning at the Bridal Villa at Touchwood Bliss",
   "description": "Give your bride a calm, special beginning at the biophilic Bridal Villa at Touchwood Bliss, Igatpuri, with a bridal closet, bathtub and family space.",
   "slug": "give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss",
-  "image": "/assets/img/blogs/bridal-villa-1.jpg"
+  "image": "/assets/img/blogs/bridal-villa-1.jpg",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss"
+  },
+  "openGraph": {
+    "title": "Give Your Bride a Special Beginning at the Bridal Villa at Touchwood Bliss",
+    "description": "Give your bride a calm, special beginning at the biophilic Bridal Villa at Touchwood Bliss, Igatpuri, with a bridal closet, bathtub and family space.",
+    "url": "https://touchwoodblissweddings.com/give-your-bride-a-special-beginning-at-the-bridal-villa-at-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/footer-logo.png"
+    ]
+  }
 }
