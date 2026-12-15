@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/vows/nutri_food.webp" alt="Pure Veg Wedding Menu Ideas: How to Plan a Delicious Menu for Your Destination Wedding" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Pure Veg Wedding Menu Ideas: How to Plan a Delicious Menu for Your Destination Wedding</h5>
+                      <p className="card-text text-muted">Pure veg and Jain wedding menu ideas for haldi, sangeet and the wedding feast, plus tips to plan a crowd-pleasing menu at Touchwood Bliss, Igatpuri.</p>
+                      <a href="/pure-veg-wedding-menu-ideas-destination-wedding-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/weddings/winterwedding.jpg" alt="Best Time for a Destination Wedding Near Mumbai: A Month-by-Month Guide to Igatpuri" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Best Time for a Destination Wedding Near Mumbai: A Month-by-Month Guide to Igatpuri</h5>

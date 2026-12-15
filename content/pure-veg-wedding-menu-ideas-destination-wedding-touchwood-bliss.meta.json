@@ -1,0 +1,69 @@
+{
+  "title": "Pure Veg Wedding Menu Ideas for a Destination Wedding",
+  "description": "Pure veg and Jain wedding menu ideas for haldi, sangeet and the wedding feast, plus tips to plan a crowd-pleasing menu at Touchwood Bliss, Igatpuri.",
+  "keywords": "pure veg wedding menu ideas, Jain wedding menu, sattvik wedding menu, pure veg wedding catering, wedding food menu ideas, wedding menu for haldi and sangeet, pure veg destination wedding resort, best pure veg wedding resort near Mumbai, wedding catering in Igatpuri, wedding resort in Igatpuri, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/pure-veg-wedding-menu-ideas-destination-wedding-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Pure Veg Wedding Menu Ideas: How to Plan a Delicious Menu for Your Destination Wedding",
+    "description": "Pure veg and Jain wedding menu ideas for haldi, sangeet and the wedding feast, plus tips to plan a crowd-pleasing menu at Touchwood Bliss, Igatpuri.",
+    "url": "https://touchwoodblissweddings.com/pure-veg-wedding-menu-ideas-destination-wedding-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-15T13:00:00+05:30",
+    "modifiedTime": "2026-12-15T13:00:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "pure veg wedding menu",
+      "Jain wedding menu",
+      "wedding catering",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/vows/nutri_food.webp",
+        "width": 1622,
+        "height": 1083,
+        "alt": "Lit wedding food counters on a lawn at dusk at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Pure Veg Wedding Menu Ideas for a Destination Wedding",
+    "description": "Pure veg and Jain wedding menu ideas for haldi, sangeet and the wedding feast, plus tips to plan a crowd-pleasing menu at Touchwood Bliss, Igatpuri.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/vows/nutri_food.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
