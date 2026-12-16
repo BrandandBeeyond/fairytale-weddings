@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/haldi/haldi10.webp" alt="15 Haldi Ceremony Ideas for a Destination Wedding at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">15 Haldi Ceremony Ideas for a Destination Wedding at Touchwood Bliss</h5>
+                      <p className="card-text text-muted">15 fun haldi ceremony ideas: sunflower stages, floral swings, petal showers, dress codes and more, at Touchwood Bliss resort in Igatpuri near Mumbai.</p>
+                      <a href="/haldi-ceremony-ideas-destination-wedding-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/classic/grand-entry1.jpeg" alt="12 Wedding Entry Ideas for the Bride and Groom at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">12 Wedding Entry Ideas for the Bride and Groom at Touchwood Bliss</h5>
