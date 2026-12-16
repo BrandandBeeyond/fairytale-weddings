@@ -18,7 +18,6 @@ import {
   CtaBand,
   Related,
 } from "@/components/blog/BlogParts";
-
 const SLUG = "best-time-for-destination-wedding-near-mumbai-igatpuri";
 const TITLE = "Best Time for a Destination Wedding Near Mumbai: A Month-by-Month Guide to Igatpuri";
 const DESC =
@@ -75,7 +74,6 @@ export default function BestTimeForDestinationWeddingNearMumbaiIgatpuriPage() {
               datePublished="2026-12-15T12:00:00+05:30"
               keywords={["best time for destination wedding near Mumbai", "wedding season Igatpuri", "monsoon wedding", "Touchwood Bliss Weddings"]}
             />
-
             <Hero
               image="/assets/img/weddings/winterwedding.jpg"
               alt="A floral mandap and glossy aisle with hills behind at Touchwood Bliss, Igatpuri near Mumbai"
@@ -84,7 +82,6 @@ export default function BestTimeForDestinationWeddingNearMumbaiIgatpuriPage() {
               meta={["Touchwood Bliss Weddings", "8 min read", "15 Dec 2026"]}
               fx="petals"
             />
-
             <Stats
               items={[
                 { value: 3, suffix: " seasons", label: "Winter, summer and monsoon weddings" },
