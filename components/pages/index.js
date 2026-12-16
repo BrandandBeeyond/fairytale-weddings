@@ -43,6 +43,7 @@ import WhyChooseTouchwoodBlissBestDestinationWeddingResortPage from "./WhyChoose
 import NriDestinationWeddingInIndiaTouchwoodBlissPage from "./NriDestinationWeddingInIndiaTouchwoodBlissPage";
 import BestTimeForDestinationWeddingNearMumbaiIgatpuriPage from "./BestTimeForDestinationWeddingNearMumbaiIgatpuriPage";
 import PureVegWeddingMenuIdeasTouchwoodBlissPage from "./PureVegWeddingMenuIdeasTouchwoodBlissPage";
+import WeddingEntryIdeasTouchwoodBlissPage from "./WeddingEntryIdeasTouchwoodBlissPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -85,4 +86,5 @@ export const PAGE_COMPONENTS = {
   "nri-destination-wedding-in-india-touchwood-bliss": NriDestinationWeddingInIndiaTouchwoodBlissPage,
   "best-time-for-destination-wedding-near-mumbai-igatpuri": BestTimeForDestinationWeddingNearMumbaiIgatpuriPage,
   "pure-veg-wedding-menu-ideas-destination-wedding-touchwood-bliss": PureVegWeddingMenuIdeasTouchwoodBlissPage,
+  "wedding-entry-ideas-bride-groom-entry-touchwood-bliss": WeddingEntryIdeasTouchwoodBlissPage,
 };

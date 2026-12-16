@@ -1271,3 +1271,16 @@
   margin: 0 0.35em;
   vertical-align: 0.12em;
 }
+
+/* tbw-mobile-tables */
+@media (max-width: 640px) {
+  .tbw-table-wrap { overflow: visible; box-shadow: none; border: 0; background: transparent; }
+  .tbw-table { min-width: 0; display: block; }
+  .tbw-table thead { display: none; }
+  .tbw-table tbody, .tbw-table tr, .tbw-table th, .tbw-table td { display: block; width: 100%; }
+  .tbw-table tbody tr { margin: 0 0 14px; border: 1px solid #f6e3e8; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 10px 26px rgba(43, 34, 48, 0.08); }
+  .tbw-table tbody th { width: 100%; background: var(--tbw-ink); color: #fff; padding: 12px 16px; font-size: 15px; border-bottom: 0; }
+  .tbw-table tbody td, .tbw-table tbody td:last-child { padding: 11px 16px; font-size: 15px; background: #fff; font-weight: 400; border-bottom: 1px solid #f6e3e8; }
+  .tbw-table tbody td:last-child { background: #fff7f9; border-bottom: 0; font-weight: 500; }
+  .tbw-table tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tbw-rose); }
+}

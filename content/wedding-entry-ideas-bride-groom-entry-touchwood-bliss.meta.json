@@ -1,0 +1,69 @@
+{
+  "title": "Wedding Entry Ideas for Bride and Groom at a Resort",
+  "description": "12 grand wedding entry ideas for the bride and groom: vintage car, cold fireworks, floral arch and more, at Touchwood Bliss resort in Igatpuri.",
+  "keywords": "wedding entry ideas, bride entry ideas, groom entry ideas, grand entry for bride and groom, couple entry ideas, baraat entry ideas, sangeet entry ideas, reception entry ideas, destination wedding entry ideas, wedding resort in Igatpuri, best destination wedding resort near Mumbai, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/wedding-entry-ideas-bride-groom-entry-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "12 Wedding Entry Ideas for the Bride and Groom at Touchwood Bliss",
+    "description": "12 grand wedding entry ideas for the bride and groom: vintage car, cold fireworks, floral arch and more, at Touchwood Bliss resort in Igatpuri.",
+    "url": "https://touchwoodblissweddings.com/wedding-entry-ideas-bride-groom-entry-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-16T12:45:00+05:30",
+    "modifiedTime": "2026-12-16T12:45:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "wedding entry ideas",
+      "bride entry",
+      "groom entry",
+      "destination wedding",
+      "Touchwood Bliss"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/classic/grand-entry1.jpeg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "A couple making a grand entry through cold fireworks at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Wedding Entry Ideas for Bride and Groom at a Resort",
+    "description": "12 grand wedding entry ideas for the bride and groom: vintage car, cold fireworks, floral arch and more, at Touchwood Bliss resort in Igatpuri.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/classic/grand-entry1.jpeg"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}

@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/classic/grand-entry1.jpeg" alt="12 Wedding Entry Ideas for the Bride and Groom at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">12 Wedding Entry Ideas for the Bride and Groom at Touchwood Bliss</h5>
+                      <p className="card-text text-muted">12 grand wedding entry ideas for the bride and groom: vintage car, cold fireworks, floral arch and more, at Touchwood Bliss resort in Igatpuri.</p>
+                      <a href="/wedding-entry-ideas-bride-groom-entry-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/vows/nutri_food.webp" alt="Pure Veg Wedding Menu Ideas: How to Plan a Delicious Menu for Your Destination Wedding" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Pure Veg Wedding Menu Ideas: How to Plan a Delicious Menu for Your Destination Wedding</h5>

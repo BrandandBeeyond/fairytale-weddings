@@ -189,7 +189,7 @@ export function Compare({ head, rows }) {
               <tr key={r[0]}>
                 <th scope="row">{r[0]}</th>
                 {r.slice(1).map((c, i) => (
-                  <td key={i}>{c}</td>
+                  <td key={i} data-label={head[i + 1]}>{c}</td>
                 ))}
               </tr>
             ))}
