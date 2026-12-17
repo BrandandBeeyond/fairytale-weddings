@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/wedding/wedding7.webp" alt="Planning a 2027 Wedding? Your Destination Wedding Guide for Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Planning a 2027 Wedding? Your Destination Wedding Guide for Touchwood Bliss</h5>
+                      <p className="card-text text-muted">Planning a 2027 wedding near Mumbai? Ideas, a month-by-month booking timeline and a venue checklist for Touchwood Bliss, Igatpuri.</p>
+                      <a href="/planning-2027-destination-wedding-near-mumbai-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/sangeet/sangeet3.webp" alt="14 Sangeet Night Ideas for a Destination Wedding at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">14 Sangeet Night Ideas for a Destination Wedding at Touchwood Bliss</h5>

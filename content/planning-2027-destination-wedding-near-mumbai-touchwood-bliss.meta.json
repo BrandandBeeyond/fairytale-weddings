@@ -1,0 +1,69 @@
+{
+  "title": "Planning a 2027 Wedding? Destination Wedding Guide, Igatpuri",
+  "description": "Planning a 2027 wedding near Mumbai? Ideas, a month-by-month booking timeline and a venue checklist for Touchwood Bliss, Igatpuri.",
+  "keywords": "2027 wedding planning, destination wedding 2027, wedding venue booking timeline, destination wedding near Mumbai, wedding planning checklist, wedding venue in Igatpuri, best wedding resort near Mumbai, wedding resort in Igatpuri, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/planning-2027-destination-wedding-near-mumbai-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Planning a 2027 Wedding? Your Destination Wedding Guide for Touchwood Bliss",
+    "description": "Planning a 2027 wedding near Mumbai? Ideas, a month-by-month booking timeline and a venue checklist for Touchwood Bliss, Igatpuri.",
+    "url": "https://touchwoodblissweddings.com/planning-2027-destination-wedding-near-mumbai-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-17T11:30:00+05:30",
+    "modifiedTime": "2026-12-17T11:30:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "2027 wedding planning",
+      "destination wedding",
+      "wedding checklist",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/gallery/wedding/wedding7.webp",
+        "width": 1920,
+        "height": 1280,
+        "alt": "A newly married couple celebrating on a lawn stage under a purple canopy at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Planning a 2027 Wedding? Destination Wedding Guide, Igatpuri",
+    "description": "Planning a 2027 wedding near Mumbai? Ideas, a month-by-month booking timeline and a venue checklist for Touchwood Bliss, Igatpuri.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/gallery/wedding/wedding7.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
