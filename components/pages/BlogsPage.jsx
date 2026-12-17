@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery_banner.jpeg" alt="10 Questions to Ask Before Booking a Wedding Resort in Igatpuri" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">10 Questions to Ask Before Booking a Wedding Resort in Igatpuri</h5>
+                      <p className="card-text text-muted">Choosing the best wedding resort in Igatpuri near Mumbai? 10 smart questions to ask before you book, with answers from Touchwood Bliss Weddings.</p>
+                      <a href="/questions-to-ask-before-booking-wedding-resort-igatpuri-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/wedding/wedding7.webp" alt="Planning a 2027 Wedding? Your Destination Wedding Guide for Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Planning a 2027 Wedding? Your Destination Wedding Guide for Touchwood Bliss</h5>
