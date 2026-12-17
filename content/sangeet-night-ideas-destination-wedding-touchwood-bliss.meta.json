@@ -1,0 +1,69 @@
+{
+  "title": "Sangeet Night Ideas for a Destination Wedding in Igatpuri",
+  "description": "14 sangeet night ideas: stage themes, dance floors, cold fireworks, mocktail bars and planning tips, at Touchwood Bliss resort in Igatpuri near Mumbai.",
+  "keywords": "sangeet night ideas, sangeet decoration ideas, sangeet stage ideas, sangeet function ideas, sangeet ideas for destination wedding, outdoor sangeet ideas, sangeet dance floor ideas, sangeet venue in Igatpuri, wedding resort in Igatpuri, best destination wedding resort near Mumbai, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/sangeet-night-ideas-destination-wedding-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "14 Sangeet Night Ideas for a Destination Wedding at Touchwood Bliss",
+    "description": "14 sangeet night ideas: stage themes, dance floors, cold fireworks, mocktail bars and planning tips, at Touchwood Bliss resort in Igatpuri near Mumbai.",
+    "url": "https://touchwoodblissweddings.com/sangeet-night-ideas-destination-wedding-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-16T13:45:00+05:30",
+    "modifiedTime": "2026-12-16T13:45:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "sangeet night ideas",
+      "sangeet decoration",
+      "destination wedding",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/gallery/sangeet/sangeet3.webp",
+        "width": 1920,
+        "height": 1280,
+        "alt": "A couple dancing under chandeliers and fairy lights at a sangeet at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Sangeet Night Ideas for a Destination Wedding in Igatpuri",
+    "description": "14 sangeet night ideas: stage themes, dance floors, cold fireworks, mocktail bars and planning tips, at Touchwood Bliss resort in Igatpuri near Mumbai.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/gallery/sangeet/sangeet3.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
