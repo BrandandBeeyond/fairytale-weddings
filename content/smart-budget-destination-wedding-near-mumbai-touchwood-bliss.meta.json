@@ -1,0 +1,68 @@
+{
+  "title": "Destination Wedding on a Budget Near Mumbai: 12 Smart Tips",
+  "description": "Plan a destination wedding near Mumbai without overspending. 12 practical budget tips, a planning timeline and a quote guide from Touchwood Bliss.",
+  "keywords": "destination wedding on a budget, budget wedding near Mumbai, wedding budget planning, cheap destination wedding near Mumbai, budget wedding resort Igatpuri, wedding venue in Igatpuri, best wedding resort near Mumbai, destination wedding near Mumbai, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/smart-budget-destination-wedding-near-mumbai-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "12 Smart Ways to Plan a Destination Wedding Near Mumbai on a Budget",
+    "description": "Plan a destination wedding near Mumbai without overspending. 12 practical budget tips, a planning timeline and a quote guide from Touchwood Bliss.",
+    "url": "https://touchwoodblissweddings.com/smart-budget-destination-wedding-near-mumbai-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-18T11:30:00+05:30",
+    "modifiedTime": "2026-12-18T11:30:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "destination wedding budget",
+      "wedding planning",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/about_banner.jpeg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "The Touchwood Bliss pool and a colourful mandap canopy with hills behind in Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Destination Wedding on a Budget Near Mumbai: 12 Smart Tips",
+    "description": "Plan a destination wedding near Mumbai without overspending. 12 practical budget tips, a planning timeline and a quote guide from Touchwood Bliss.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/about_banner.jpeg"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}

@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/about_banner.jpeg" alt="12 Smart Ways to Plan a Destination Wedding Near Mumbai on a Budget" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">12 Smart Ways to Plan a Destination Wedding Near Mumbai on a Budget</h5>
+                      <p className="card-text text-muted">Plan a destination wedding near Mumbai without overspending. 12 practical budget tips, a planning timeline and a quote guide from Touchwood Bliss.</p>
+                      <a href="/smart-budget-destination-wedding-near-mumbai-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery_banner.jpeg" alt="10 Questions to Ask Before Booking a Wedding Resort in Igatpuri" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">10 Questions to Ask Before Booking a Wedding Resort in Igatpuri</h5>
