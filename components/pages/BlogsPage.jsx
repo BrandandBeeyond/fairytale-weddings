@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/farmside.jpg" alt="12 Mehendi Ceremony Ideas for a Destination Wedding at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">12 Mehendi Ceremony Ideas for a Destination Wedding at Touchwood Bliss</h5>
+                      <p className="card-text text-muted">12 mehendi ceremony ideas: lounge corners, colour themes, props, favours and a sample schedule for a destination wedding at Touchwood Bliss, Igatpuri.</p>
+                      <a href="/mehendi-ceremony-ideas-destination-wedding-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/about_banner.jpeg" alt="12 Smart Ways to Plan a Destination Wedding Near Mumbai on a Budget" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">12 Smart Ways to Plan a Destination Wedding Near Mumbai on a Budget</h5>

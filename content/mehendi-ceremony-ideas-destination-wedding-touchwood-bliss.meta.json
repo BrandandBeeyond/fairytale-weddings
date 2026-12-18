@@ -1,0 +1,69 @@
+{
+  "title": "12 Mehendi Ceremony Ideas for a Destination Wedding",
+  "description": "12 mehendi ceremony ideas: lounge corners, colour themes, props, favours and a sample schedule for a destination wedding at Touchwood Bliss, Igatpuri.",
+  "keywords": "mehendi ceremony ideas, mehendi decoration ideas, mehendi function ideas, destination wedding mehendi, outdoor mehendi ideas, mehendi lounge ideas, wedding resort in Igatpuri, best destination wedding resort near Mumbai, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/mehendi-ceremony-ideas-destination-wedding-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "12 Mehendi Ceremony Ideas for a Destination Wedding at Touchwood Bliss",
+    "description": "12 mehendi ceremony ideas: lounge corners, colour themes, props, favours and a sample schedule for a destination wedding at Touchwood Bliss, Igatpuri.",
+    "url": "https://touchwoodblissweddings.com/mehendi-ceremony-ideas-destination-wedding-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-18T11:45:00+05:30",
+    "modifiedTime": "2026-12-18T11:45:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "mehendi ceremony ideas",
+      "mehendi decoration",
+      "destination wedding",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/farmside.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "An evening lawn with seating, fairy lights and hills behind at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "12 Mehendi Ceremony Ideas for a Destination Wedding",
+    "description": "12 mehendi ceremony ideas: lounge corners, colour themes, props, favours and a sample schedule for a destination wedding at Touchwood Bliss, Igatpuri.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/farmside.jpg"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
