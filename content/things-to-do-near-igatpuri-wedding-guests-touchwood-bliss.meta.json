@@ -1,0 +1,69 @@
+{
+  "title": "Things to Do Near Igatpuri for Wedding Guests",
+  "description": "Nearby places, treks and temples near Igatpuri, plus a sample weekend plan to keep your wedding guests happy at Touchwood Bliss resort near Mumbai.",
+  "keywords": "things to do in Igatpuri, places to visit near Igatpuri, Igatpuri tourist places, weekend getaway near Mumbai, wedding guests activities, destination wedding guest guide, wedding resort in Igatpuri, best destination wedding resort near Mumbai, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/things-to-do-near-igatpuri-wedding-guests-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Things to Do Near Igatpuri: A Guest Guide for Your Wedding Weekend",
+    "description": "Nearby places, treks and temples near Igatpuri, plus a sample weekend plan to keep your wedding guests happy at Touchwood Bliss resort near Mumbai.",
+    "url": "https://touchwoodblissweddings.com/things-to-do-near-igatpuri-wedding-guests-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-21T11:00:00+05:30",
+    "modifiedTime": "2026-12-21T11:00:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "things to do in Igatpuri",
+      "wedding guest guide",
+      "destination wedding",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/weddings/summerwedding.jpg",
+        "width": 1920,
+        "height": 1281,
+        "alt": "A couple celebrating with flower petals on a poolside stage at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Things to Do Near Igatpuri for Wedding Guests",
+    "description": "Nearby places, treks and temples near Igatpuri, plus a sample weekend plan to keep your wedding guests happy at Touchwood Bliss resort near Mumbai.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/weddings/summerwedding.jpg"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}

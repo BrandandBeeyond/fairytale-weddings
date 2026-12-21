@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/weddings/summerwedding.jpg" alt="Things to Do Near Igatpuri: A Guest Guide for Your Wedding Weekend" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Things to Do Near Igatpuri: A Guest Guide for Your Wedding Weekend</h5>
+                      <p className="card-text text-muted">Nearby places, treks and temples near Igatpuri, plus a sample weekend plan to keep your wedding guests happy at Touchwood Bliss resort near Mumbai.</p>
+                      <a href="/things-to-do-near-igatpuri-wedding-guests-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/farmside.jpg" alt="12 Mehendi Ceremony Ideas for a Destination Wedding at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">12 Mehendi Ceremony Ideas for a Destination Wedding at Touchwood Bliss</h5>
