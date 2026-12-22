@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/reception/rec4.webp" alt="Can You Plan a Destination Wedding in 90 Days? Yes, Here Is How" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Can You Plan a Destination Wedding in 90 Days? Yes, Here Is How</h5>
+                      <p className="card-text text-muted">A 90-day plan to organise a destination wedding near Mumbai, with a countdown, do and don't list and a quick enquiry guide for Touchwood Bliss.</p>
+                      <a href="/plan-destination-wedding-in-90-days-near-mumbai-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/banners/nehavilla.jpg" alt="Intimate Destination Wedding Near Mumbai: Why a Small Guest List Is the New Luxury" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Intimate Destination Wedding Near Mumbai: Why a Small Guest List Is the New Luxury</h5>
