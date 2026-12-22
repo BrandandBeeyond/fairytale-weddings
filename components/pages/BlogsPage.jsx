@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/banners/nehavilla.jpg" alt="Intimate Destination Wedding Near Mumbai: Why a Small Guest List Is the New Luxury" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Intimate Destination Wedding Near Mumbai: Why a Small Guest List Is the New Luxury</h5>
+                      <p className="card-text text-muted">Planning a small wedding near Mumbai? Myths, benefits, a checklist and a step-by-step plan for an intimate destination wedding at Touchwood Bliss.</p>
+                      <a href="/intimate-destination-wedding-near-mumbai-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/weddings/summerwedding.jpg" alt="Things to Do Near Igatpuri: A Guest Guide for Your Wedding Weekend" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Things to Do Near Igatpuri: A Guest Guide for Your Wedding Weekend</h5>
