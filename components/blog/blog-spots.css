@@ -1,0 +1,13 @@
+/* photo spot tiles and time chips (scoped to .tbw-blog) */
+.tbw-blog .tbw-spots{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:1080px;margin:0 auto}
+.tbw-blog .tbw-spot{position:relative;border-radius:26px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;box-shadow:0 16px 38px rgba(43,34,48,.18)}
+.tbw-blog .tbw-spot:nth-child(1),.tbw-blog .tbw-spot:nth-child(4){min-height:420px}
+.tbw-blog .tbw-spot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tbw-blog .tbw-spot:hover img{transform:scale(1.06)}
+.tbw-blog .tbw-spot:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,24,0) 35%,rgba(20,12,24,.82))}
+.tbw-blog .tbw-spot-body{position:relative;z-index:2;padding:22px 24px;color:#fff}
+.tbw-blog .tbw-spot-time{display:inline-block;background:#ffa3c0;color:#2b2230;font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:10px}
+.tbw-blog .tbw-spot h3{margin:0 0 6px;font-size:23px;color:#fff}
+.tbw-blog .tbw-spot p{margin:0;line-height:1.55;color:#f3e9f4!important;font-size:15.5px}
+.tbw-blog .tbw-spot-num{position:absolute;z-index:2;top:16px;right:20px;font-size:54px;font-weight:700;color:rgba(255,255,255,.55);line-height:1}
+@media (max-width:760px){.tbw-blog .tbw-spots{grid-template-columns:1fr}.tbw-blog .tbw-spot,.tbw-blog .tbw-spot:nth-child(1),.tbw-blog .tbw-spot:nth-child(4){min-height:330px}}
