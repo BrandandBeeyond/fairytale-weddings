@@ -1,0 +1,68 @@
+{
+  "title": "Real Weddings at Touchwood Bliss: Watch Video and Photos",
+  "description": "See real moments from weddings at Touchwood Bliss, Igatpuri: a resort video, a photo wall and what to expect for your own wedding near Mumbai.",
+  "keywords": "Touchwood Bliss wedding video, real weddings Igatpuri, wedding photos Touchwood Bliss, Fairytale Weddings by Touchwood Bliss, wedding resort in Igatpuri, destination wedding near Mumbai, best wedding resort near Mumbai, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/watch-real-weddings-at-touchwood-bliss-igatpuri-video-photos"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Watch Real Weddings at Touchwood Bliss, Igatpuri: Video and Photos",
+    "description": "See real moments from weddings at Touchwood Bliss, Igatpuri: a resort video, a photo wall and what to expect for your own wedding near Mumbai.",
+    "url": "https://touchwoodblissweddings.com/watch-real-weddings-at-touchwood-bliss-igatpuri-video-photos",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-24T11:30:00+05:30",
+    "modifiedTime": "2026-12-24T11:30:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "real weddings",
+      "wedding video",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/gallery/barat_swagat/baarat5.webp",
+        "width": 1920,
+        "height": 1280,
+        "alt": "A couple arriving on a flower-decked quad bike amid coloured smoke and family at Touchwood Bliss"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Real Weddings at Touchwood Bliss: Watch Video and Photos",
+    "description": "See real moments from weddings at Touchwood Bliss, Igatpuri: a resort video, a photo wall and what to expect for your own wedding near Mumbai.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/gallery/barat_swagat/baarat5.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}

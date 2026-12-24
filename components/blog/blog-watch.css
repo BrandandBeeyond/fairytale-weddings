@@ -1,0 +1,20 @@
+/* video embed, photo wall, follow cards (scoped to .tbw-blog) */
+.tbw-blog .tbw-video{max-width:960px;margin:0 auto;border-radius:24px;overflow:hidden;box-shadow:0 22px 50px rgba(43,34,48,.25);background:#000;aspect-ratio:16/9;position:relative}
+.tbw-blog .tbw-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tbw-blog .tbw-video-cap{max-width:960px;margin:14px auto 0;text-align:center;color:#6d6474;font-size:15px;line-height:1.55}
+.tbw-blog .tbw-wall{columns:3;column-gap:14px;max-width:1080px;margin:0 auto}
+.tbw-blog .tbw-wall figure{break-inside:avoid;margin:0 0 14px;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 26px rgba(43,34,48,.12)}
+.tbw-blog .tbw-wall img{width:100%;height:auto;display:block;transition:transform .5s}
+.tbw-blog .tbw-wall figure:hover img{transform:scale(1.05)}
+.tbw-blog .tbw-wall figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);color:#a8466a;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px}
+.tbw-blog .tbw-follow{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:0 auto}
+.tbw-blog .tbw-follow a{display:block;border-radius:22px;padding:26px;text-decoration:none!important;color:#fff!important;transition:transform .25s}
+.tbw-blog .tbw-follow a:hover{transform:translateY(-4px)}
+.tbw-blog .tbw-follow .tbw-ig{background:linear-gradient(135deg,#8a3ab9,#e95950 60%,#fccc63)}
+.tbw-blog .tbw-follow .tbw-yt{background:linear-gradient(135deg,#2b2230,#c4302b)}
+.tbw-blog .tbw-follow b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-bottom:6px}
+.tbw-blog .tbw-follow h3{margin:0 0 6px;font-size:23px;color:#fff}
+.tbw-blog .tbw-follow p{margin:0 0 14px;line-height:1.55;color:#fff!important;opacity:.95}
+.tbw-blog .tbw-follow span{font-weight:700;border-bottom:2px solid rgba(255,255,255,.7)}
+@media (max-width:900px){.tbw-blog .tbw-wall{columns:2}}
+@media (max-width:560px){.tbw-blog .tbw-wall{columns:2;column-gap:10px}.tbw-blog .tbw-wall figure{margin-bottom:10px;border-radius:14px}.tbw-blog .tbw-follow{grid-template-columns:1fr}.tbw-blog .tbw-video{border-radius:16px}}

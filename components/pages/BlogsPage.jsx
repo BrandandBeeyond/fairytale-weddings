@@ -18,6 +18,26 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/crafted/reception_pinjara2.jpeg" alt="Classic, Crafted or Heart Crafted? Choose Your Wedding Style at Touchwood Bliss" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Classic, Crafted or Heart Crafted? Choose Your Wedding Style at Touchwood Bliss</h5>
+                      <p className="card-text text-muted">Not sure which wedding style suits you? Compare Classic, Crafted and Heart Crafted weddings at Touchwood Bliss, Igatpuri, function by function.</p>
+                      <a href="/classic-vs-crafted-vs-heart-crafted-weddings-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/barat_swagat/baarat5.webp" alt="Watch Real Weddings at Touchwood Bliss, Igatpuri: Video and Photos" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Watch Real Weddings at Touchwood Bliss, Igatpuri: Video and Photos</h5>
+                      <p className="card-text text-muted">See real moments from weddings at Touchwood Bliss, Igatpuri: a resort video, a photo wall and what to expect for your own wedding near Mumbai.</p>
+                      <a href="/watch-real-weddings-at-touchwood-bliss-igatpuri-video-photos" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/reception/rec4.webp" alt="Can You Plan a Destination Wedding in 90 Days? Yes, Here Is How" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Can You Plan a Destination Wedding in 90 Days? Yes, Here Is How</h5>

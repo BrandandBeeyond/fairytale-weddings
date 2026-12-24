@@ -1,0 +1,69 @@
+{
+  "title": "Classic vs Crafted vs Heart Crafted Weddings, Igatpuri",
+  "description": "Not sure which wedding style suits you? Compare Classic, Crafted and Heart Crafted weddings at Touchwood Bliss, Igatpuri, function by function.",
+  "keywords": "Classic wedding Igatpuri, Crafted wedding, Heart Crafted wedding, Touchwood Bliss wedding packages, wedding styles, wedding resort in Igatpuri, destination wedding near Mumbai, best wedding resort near Mumbai, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/classic-vs-crafted-vs-heart-crafted-weddings-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Classic, Crafted or Heart Crafted? Choose Your Wedding Style at Touchwood Bliss",
+    "description": "Not sure which wedding style suits you? Compare Classic, Crafted and Heart Crafted weddings at Touchwood Bliss, Igatpuri, function by function.",
+    "url": "https://touchwoodblissweddings.com/classic-vs-crafted-vs-heart-crafted-weddings-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-24T12:00:00+05:30",
+    "modifiedTime": "2026-12-24T12:00:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "wedding styles",
+      "Classic wedding",
+      "Crafted wedding",
+      "Heart Crafted wedding",
+      "Touchwood Bliss"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/crafted/reception_pinjara2.jpeg",
+        "width": 1920,
+        "height": 1281,
+        "alt": "A gold dome stage with a flower aisle on the lawn at night at Touchwood Bliss, Igatpuri"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Classic vs Crafted vs Heart Crafted Weddings, Igatpuri",
+    "description": "Not sure which wedding style suits you? Compare Classic, Crafted and Heart Crafted weddings at Touchwood Bliss, Igatpuri, function by function.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/crafted/reception_pinjara2.jpeg"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
