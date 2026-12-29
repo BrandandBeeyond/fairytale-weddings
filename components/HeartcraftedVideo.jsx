@@ -30,10 +30,10 @@ export default function HeartcraftedVideo() {
         className="img-fluid workcut"
         alt=""
       />
-      <div className="ourworkoverlay" />
+      <div className="ourworkoverlay" style={{ height: 160 }} />
       <h4 className="text-head sec_title worktitle">Our Heartcrafted Moments</h4>
       {/* The video is taller than its frame so the black bars in the footage are cropped out */}
-      <div className="workslide1 w-100 overflow-hidden">
+      <div className="workslide1 w-100 overflow-hidden" style={{ height: "clamp(340px, 38vw, 620px)" }}>
         <video
           ref={ref}
           style={{
