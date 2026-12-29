@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/blogs/pink-aisle.webp" alt="Engagement, Ring Ceremony and Proposal Ideas Near Mumbai" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Engagement, Ring Ceremony and Proposal Ideas Near Mumbai</h5>
+                      <p className="card-text text-muted">Engagement, ring ceremony and surprise proposal ideas near Mumbai, with stage styles, timing tips and how to plan it at Touchwood Bliss, Igatpuri.</p>
+                      <a href="/engagement-ring-ceremony-proposal-ideas-near-mumbai-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/reception/rec1.webp" alt="Wedding Reception Ideas: A Grand Night at a Destination Wedding Near Mumbai" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Wedding Reception Ideas: A Grand Night at a Destination Wedding Near Mumbai</h5>

@@ -1,0 +1,13 @@
+/* mood board with a tall feature tile and captions (scoped to .tbw-blog) */
+.tbw-blog .tbw-mood{display:grid;grid-template-columns:1.05fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;max-width:1120px;margin:0 auto}
+.tbw-blog .tbw-mood figure{position:relative;margin:0;border-radius:24px;overflow:hidden;box-shadow:0 14px 34px rgba(43,34,48,.16)}
+.tbw-blog .tbw-mood figure:first-child{grid-row:span 2}
+.tbw-blog .tbw-mood img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.tbw-blog .tbw-mood figure:hover img{transform:scale(1.06)}
+.tbw-blog .tbw-mood figure:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,24,0) 55%,rgba(20,12,24,.78))}
+.tbw-blog .tbw-mood figcaption{position:absolute;z-index:2;left:18px;right:18px;bottom:16px;color:#fff}
+.tbw-blog .tbw-mood figcaption b{display:inline-block;background:#ffa3c0;color:#2b2230;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:6px}
+.tbw-blog .tbw-mood figcaption span{display:block;font-size:17px;font-weight:600;line-height:1.3}
+.tbw-blog .tbw-ring-note{max-width:760px;margin:22px auto 0;text-align:center;font-size:15px;color:#6d6474}
+@media (max-width:860px){.tbw-blog .tbw-mood{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:220px}.tbw-blog .tbw-mood figure:first-child{grid-column:span 2;grid-row:span 2;min-height:380px}}
+@media (max-width:520px){.tbw-blog .tbw-mood{grid-template-columns:1fr;grid-auto-rows:240px}.tbw-blog .tbw-mood figure:first-child{grid-column:auto;grid-row:span 2;min-height:0}}

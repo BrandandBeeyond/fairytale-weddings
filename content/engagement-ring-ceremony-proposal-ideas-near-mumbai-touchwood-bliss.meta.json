@@ -1,0 +1,69 @@
+{
+  "title": "Engagement and Ring Ceremony Ideas Near Mumbai",
+  "description": "Engagement, ring ceremony and surprise proposal ideas near Mumbai, with stage styles, timing tips and how to plan it at Touchwood Bliss, Igatpuri.",
+  "keywords": "engagement ideas near Mumbai, ring ceremony venue, surprise proposal ideas, engagement venue near Mumbai, destination wedding near Mumbai, wedding resort in Igatpuri, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/engagement-ring-ceremony-proposal-ideas-near-mumbai-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Engagement, Ring Ceremony and Proposal Ideas Near Mumbai",
+    "description": "Engagement, ring ceremony and surprise proposal ideas near Mumbai, with stage styles, timing tips and how to plan it at Touchwood Bliss, Igatpuri.",
+    "url": "https://touchwoodblissweddings.com/engagement-ring-ceremony-proposal-ideas-near-mumbai-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-29T18:30:00+05:30",
+    "modifiedTime": "2026-12-29T18:30:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "engagement ideas",
+      "ring ceremony",
+      "proposal ideas",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/blogs/pink-aisle.webp",
+        "width": 1600,
+        "height": 1066,
+        "alt": "A pink and white draped lawn aisle with petals leading toward the hills"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Engagement and Ring Ceremony Ideas Near Mumbai",
+    "description": "Engagement, ring ceremony and surprise proposal ideas near Mumbai, with stage styles, timing tips and how to plan it at Touchwood Bliss, Igatpuri.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/blogs/pink-aisle.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
