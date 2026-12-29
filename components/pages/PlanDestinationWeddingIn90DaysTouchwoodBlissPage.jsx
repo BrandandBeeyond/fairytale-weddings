@@ -129,7 +129,7 @@ export default function PlanDestinationWeddingIn90DaysTouchwoodBlissPage() {
                     <h3>Have a date in mind?</h3>
                     <p>Share your dates and guest count and the team will tell you what is available.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am planning a wedding at Touchwood Bliss at short notice and would like to check available dates. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check dates on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am planning a wedding at Touchwood Bliss at short notice and would like to check available dates. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check dates on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -300,7 +300,7 @@ export default function PlanDestinationWeddingIn90DaysTouchwoodBlissPage() {
                     <h3>Ready to move fast?</h3>
                     <p>Tell the Touchwood Bliss team your dates and ideas and get a clear plan for your wedding.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am planning a wedding at Touchwood Bliss at short notice and would like to check available dates. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check dates on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am planning a wedding at Touchwood Bliss at short notice and would like to check available dates. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check dates on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -331,7 +331,7 @@ export default function PlanDestinationWeddingIn90DaysTouchwoodBlissPage() {
                 <p>
                   Share your preferred dates and guest count through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am planning a wedding at Touchwood Bliss at short notice and would like to check available dates. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am planning a wedding at Touchwood Bliss at short notice and would like to check available dates. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -376,7 +376,7 @@ export default function PlanDestinationWeddingIn90DaysTouchwoodBlissPage() {
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

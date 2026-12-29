@@ -37,3 +37,8 @@ img[class*="dhabba"],
   transform: none;
   padding: 24px 0;
 }
+
+/* White header logo: soft shadow keeps the lettering readable over light sections */
+#header .navbar-brand .logo {
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.55)) drop-shadow(0 1px 4px rgba(0, 0, 0, 0.35));
+}

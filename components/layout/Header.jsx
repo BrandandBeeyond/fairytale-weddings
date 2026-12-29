@@ -9,7 +9,7 @@ export default function Header() {
               <a href="/">
                 <img
                   loading="lazy"
-                  src="/assets/img/fairytale_black.png"
+                  src="/assets/img/fairytale-logo-white.png"
                   className="img-fluid logo"
                   alt="Website Logo"
                 />
@@ -136,7 +136,7 @@ export default function Header() {
                             </li>
                             <li className="social-item">
                               <a
-                                href="https://api.whatsapp.com/send?phone=917030060622&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+                                href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
                                 className="social-links"
                               >
                                 <i className="fab fa-whatsapp" />

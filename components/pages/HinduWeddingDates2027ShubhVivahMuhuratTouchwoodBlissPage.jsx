@@ -132,7 +132,7 @@ export default function HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage
                     <h3>Have a 2027 date in mind?</h3>
                     <p>Share it with the team and check availability at Touchwood Bliss.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we have a 2027 muhurat date in mind and would like to check availability at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check my date on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we have a 2027 muhurat date in mind and would like to check availability at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check my date on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -235,7 +235,7 @@ export default function HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage
                     <h3>Found your muhurat?</h3>
                     <p>Tell us your date, guest count and ideas and plan your wedding with one team.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we have a 2027 muhurat date in mind and would like to check availability at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check my date on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we have a 2027 muhurat date in mind and would like to check availability at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Check my date on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -303,7 +303,7 @@ export default function HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage
                 <p>
                   Share your date, guest count and functions through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we have a 2027 muhurat date in mind and would like to check availability at Touchwood Bliss. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we have a 2027 muhurat date in mind and would like to check availability at Touchwood Bliss. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -348,7 +348,7 @@ export default function HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

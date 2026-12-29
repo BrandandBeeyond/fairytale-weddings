@@ -236,7 +236,7 @@ export default function PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage(
                     <h3>Want to shoot here?</h3>
                     <p>Share your dates and ideas and ask the team about shoot timings and spots.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we would like to plan a pre-wedding photoshoot and our wedding at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Ask on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we would like to plan a pre-wedding photoshoot and our wedding at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Ask on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -332,7 +332,7 @@ export default function PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage(
                 <p>
                   Share your dates and ideas through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we would like to plan a pre-wedding photoshoot and our wedding at Touchwood Bliss. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we would like to plan a pre-wedding photoshoot and our wedding at Touchwood Bliss. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -377,7 +377,7 @@ export default function PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage(
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

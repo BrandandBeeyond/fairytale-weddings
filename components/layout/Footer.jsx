@@ -114,7 +114,7 @@ export default function Footer() {
                   </li>
                   <li className="social-item">
                     <a
-                      href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+                      href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
                       className="social-links"
                     >
                       <i className="fab fa-whatsapp" />

@@ -1,3 +1,4 @@
+import HeartcraftedVideo from "@/components/HeartcraftedVideo";
 import HeaderWhereDreamsMeetTheMountains from "@/components/layout/HeaderWhereDreamsMeetTheMountains";
 import Footer from "@/components/layout/Footer";
 
@@ -495,68 +496,7 @@ export default function WhereDreamsMeetTheMountainsPage() {
               </div>
             </div>
           </section>
-          <section className="ourwork mt-15">
-            <img loading="lazy" src="/assets/img/workdhabba.svg" className="img-fluid workcut" alt="" />
-            <div className="ourworkoverlay" />
-            <h4 className="text-head sec_title worktitle">Our Heartcrafted Moments</h4>
-            <div id="carouselExample" className="carousel slide carousel-fade" data-bs-ride="carousel">
-              <div className="carousel-inner">
-                <div className="carousel-item active">
-                  <img
-                    src="/assets/img/slider1.jpeg"
-                    className="d-block w-100 img-fluid workslide1"
-                    alt="..."
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div className="carousel-item">
-                  <img
-                    src="/assets/img/slider2.jpeg"
-                    className="d-block w-100 img-fluid workslide2"
-                    alt="..."
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div className="carousel-item">
-                  <img
-                    src="/assets/img/slider3.jpeg"
-                    className="d-block w-100 img-fluid workslide2"
-                    alt="..."
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div className="carousel-item">
-                  <img
-                    src="/assets/img/slider4.jpeg"
-                    className="d-block w-100 img-fluid workslide2"
-                    alt="..."
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div className="carousel-item">
-                  <img
-                    src="/assets/img/ourwork/work5.jpg"
-                    className="d-block w-100 img-fluid workslide2"
-                    alt="..."
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-              </div>
-              <button
-                className="carousel-control-next"
-                type="button"
-                data-bs-target="#carouselExample"
-                data-bs-slide="next"
-              >
-                <i className="bi bi-chevron-right display-1 text-white circle pulse" />
-              </button>
-            </div>
-          </section>
+          <HeartcraftedVideo />
           <section className="testisec position-relative pt-5">
             <img
               loading="lazy"
@@ -776,7 +716,7 @@ export default function WhereDreamsMeetTheMountainsPage() {
           </section>
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

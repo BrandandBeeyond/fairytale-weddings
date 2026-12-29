@@ -296,7 +296,7 @@ export default function HaldiCeremonyIdeasTouchwoodBlissPage() {
                 <p>
                   Send your dates and ideas through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am planning a wedding at Touchwood Bliss and would like to discuss haldi ceremony ideas and décor. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am planning a wedding at Touchwood Bliss and would like to discuss haldi ceremony ideas and décor. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -341,7 +341,7 @@ export default function HaldiCeremonyIdeasTouchwoodBlissPage() {
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

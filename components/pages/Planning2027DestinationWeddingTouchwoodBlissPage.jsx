@@ -283,7 +283,7 @@ export default function Planning2027DestinationWeddingTouchwoodBlissPage() {
                 <p>
                   Send your preferred dates and guest count through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am planning a wedding in 2027 at Touchwood Bliss and would like to check dates and plan a site visit. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am planning a wedding in 2027 at Touchwood Bliss and would like to check dates and plan a site visit. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -328,7 +328,7 @@ export default function Planning2027DestinationWeddingTouchwoodBlissPage() {
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

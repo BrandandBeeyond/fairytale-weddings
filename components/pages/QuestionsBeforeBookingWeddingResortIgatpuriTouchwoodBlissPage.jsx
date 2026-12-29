@@ -250,7 +250,7 @@ export default function QuestionsBeforeBookingWeddingResortIgatpuriTouchwoodBlis
                 <p>
                   Arrange a visit through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am looking for a wedding resort in Igatpuri and would like to plan a visit to Touchwood Bliss. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am looking for a wedding resort in Igatpuri and would like to plan a visit to Touchwood Bliss. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -295,7 +295,7 @@ export default function QuestionsBeforeBookingWeddingResortIgatpuriTouchwoodBlis
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

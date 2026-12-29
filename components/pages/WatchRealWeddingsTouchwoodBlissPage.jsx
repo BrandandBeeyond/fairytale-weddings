@@ -161,7 +161,7 @@ export default function WatchRealWeddingsTouchwoodBlissPage() {
                     <h3>Liked what you saw?</h3>
                     <p>Tell the team your dates and ideas and plan a visit.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I watched the wedding video and photos on your blog and would like to plan a wedding at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Plan a visit on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I watched the wedding video and photos on your blog and would like to plan a wedding at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Plan a visit on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -198,7 +198,7 @@ export default function WatchRealWeddingsTouchwoodBlissPage() {
                 <p>
                   Share your dates and guest count through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I watched the wedding video and photos on your blog and would like to plan a wedding at Touchwood Bliss. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I watched the wedding video and photos on your blog and would like to plan a wedding at Touchwood Bliss. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -243,7 +243,7 @@ export default function WatchRealWeddingsTouchwoodBlissPage() {
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

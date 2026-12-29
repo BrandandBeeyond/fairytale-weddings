@@ -203,7 +203,7 @@ export default function ClassicCraftedHeartCraftedWeddingsTouchwoodBlissPage() {
                     <h3>Still deciding?</h3>
                     <p>Tell the team about your family and your dream day and they will suggest a style.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am trying to choose between the Classic, Crafted and Heart Crafted wedding styles at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Talk to the team</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am trying to choose between the Classic, Crafted and Heart Crafted wedding styles at Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Talk to the team</a>
                 </div>
               </div>
             </section>
@@ -278,7 +278,7 @@ export default function ClassicCraftedHeartCraftedWeddingsTouchwoodBlissPage() {
                 <p>
                   Share your dates, guest count and ideas through the <a href="/contact#contactform">contact page</a> or on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am trying to choose between the Classic, Crafted and Heart Crafted wedding styles at Touchwood Bliss. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am trying to choose between the Classic, Crafted and Heart Crafted wedding styles at Touchwood Bliss. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -323,7 +323,7 @@ export default function ClassicCraftedHeartCraftedWeddingsTouchwoodBlissPage() {
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >

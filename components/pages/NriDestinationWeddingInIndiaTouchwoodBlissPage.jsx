@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "How do I enquire or book from another country?",
-    a: "Use the contact page or message the team on WhatsApp at +91 70300 60902, which works from any country. Mention your dates, guest count, functions and your time zone so the team can reply at a convenient time.",
+    a: "Use the contact page or message the team on WhatsApp at +91 70300 60422, which works from any country. Mention your dates, guest count, functions and your time zone so the team can reply at a convenient time.",
   },
 ];
 
@@ -283,7 +283,7 @@ export default function NriDestinationWeddingInIndiaTouchwoodBlissPage() {
                   Send your dates, guest count and functions through the{" "}
                   <a href="/contact#contactform">contact page</a>, or message the team on{" "}
                   <a
-                    href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I am planning an NRI wedding in India and would like to discuss Touchwood Bliss. Kindly connect - Thanks"
+                    href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I am planning an NRI wedding in India and would like to discuss Touchwood Bliss. Kindly connect - Thanks"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -329,7 +329,7 @@ export default function NriDestinationWeddingInIndiaTouchwoodBlissPage() {
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >
