@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 
-// "Our Heartcrafted Moments" with a silent background video.
+// "Our Heartcrafted Moments": a silent background video.
 // The video downloads and plays only when the section scrolls into view, and pauses when it leaves.
 export default function HeartcraftedVideo() {
   const ref = useRef(null);
@@ -22,16 +22,7 @@ export default function HeartcraftedVideo() {
   }, []);
 
   return (
-    <section className="ourwork mt-15">
-      <img
-        decoding="async"
-        loading="lazy"
-        src="/assets/img/workdhabba.svg"
-        className="img-fluid workcut"
-        alt=""
-      />
-      <div className="ourworkoverlay" style={{ height: 160 }} />
-      <h4 className="text-head sec_title worktitle">Our Heartcrafted Moments</h4>
+    <section className="ourwork mt-15" aria-label="Our Heartcrafted Moments">
       {/* The video is taller than its frame so the black bars in the footage are cropped out */}
       <div className="workslide1 w-100 overflow-hidden" style={{ height: "clamp(340px, 38vw, 620px)" }}>
         <video
