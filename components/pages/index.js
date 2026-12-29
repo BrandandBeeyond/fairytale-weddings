@@ -56,6 +56,7 @@ import PlanDestinationWeddingIn90DaysTouchwoodBlissPage from "./PlanDestinationW
 import WatchRealWeddingsTouchwoodBlissPage from "./WatchRealWeddingsTouchwoodBlissPage";
 import ClassicCraftedHeartCraftedWeddingsTouchwoodBlissPage from "./ClassicCraftedHeartCraftedWeddingsTouchwoodBlissPage";
 import PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage from "./PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage";
+import HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage from "./HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -111,4 +112,5 @@ export const PAGE_COMPONENTS = {
   "watch-real-weddings-at-touchwood-bliss-igatpuri-video-photos": WatchRealWeddingsTouchwoodBlissPage,
   "classic-vs-crafted-vs-heart-crafted-weddings-touchwood-bliss": ClassicCraftedHeartCraftedWeddingsTouchwoodBlissPage,
   "pre-wedding-photoshoot-locations-igatpuri-touchwood-bliss": PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage,
+  "hindu-wedding-dates-2027-shubh-vivah-muhurat-touchwood-bliss": HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage,
 };
