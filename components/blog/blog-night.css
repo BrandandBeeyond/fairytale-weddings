@@ -1,0 +1,19 @@
+/* reception night: flow rail + idea rows (scoped to .tbw-blog) */
+.tbw-blog .tbw-night{background:linear-gradient(160deg,#241a2b,#3a2440);padding:70px 0}
+.tbw-blog .tbw-night .tbw-eyebrow{color:#ffa3c0}
+.tbw-blog .tbw-night .tbw-h2{color:#fff}
+.tbw-blog .tbw-flow{display:flex;gap:0;max-width:1120px;margin:0 auto;padding:6px 20px 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;-webkit-overflow-scrolling:touch}
+.tbw-blog .tbw-flow-step{flex:1 0 200px;scroll-snap-align:start;position:relative;padding:22px 20px 20px;margin-right:16px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.tbw-blog .tbw-flow-step:not(:last-child):after{content:"";position:absolute;right:-17px;top:50%;width:17px;height:2px;background:#ffa3c0}
+.tbw-blog .tbw-flow-step b{display:inline-block;background:#ffa3c0;color:#2b2230;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+.tbw-blog .tbw-flow-step h3{margin:0 0 6px;font-size:19px;color:#fff}
+.tbw-blog .tbw-flow-step p{margin:0;font-size:14.5px;line-height:1.55;color:#e8dcea!important}
+.tbw-blog .tbw-idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;max-width:1060px;margin:0 auto 22px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 16px 40px rgba(43,34,48,.12)}
+.tbw-blog .tbw-idea:nth-child(even){direction:rtl}
+.tbw-blog .tbw-idea:nth-child(even)>*{direction:ltr}
+.tbw-blog .tbw-idea img{width:100%;height:100%;min-height:280px;object-fit:cover;display:block}
+.tbw-blog .tbw-idea-body{padding:30px 32px;display:flex;flex-direction:column;justify-content:center}
+.tbw-blog .tbw-idea-tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#c2557a;background:#fff0f4;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.tbw-blog .tbw-idea h3{margin:0 0 8px;font-size:25px}
+.tbw-blog .tbw-idea p{margin:0;line-height:1.65;color:#5a5062}
+@media (max-width:760px){.tbw-blog .tbw-idea,.tbw-blog .tbw-idea:nth-child(even){grid-template-columns:1fr;direction:ltr}.tbw-blog .tbw-idea img{min-height:220px;max-height:260px}.tbw-blog .tbw-idea-body{padding:22px}.tbw-blog .tbw-flow-step{flex-basis:78%}}
