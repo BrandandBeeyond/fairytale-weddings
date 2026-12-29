@@ -189,7 +189,7 @@ export default function WeddingReceptionIdeasDestinationWeddingNearMumbaiTouchwo
                     <h3>Want a reception like this?</h3>
                     <p>Share your date and guest count and we will help plan your night.</p>
                   </div>
-                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we are planning a wedding reception and would like to know more about Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Plan my reception on WhatsApp</a>
+                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we are planning a wedding reception and would like to know more about Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">Plan my reception on WhatsApp</a>
                 </div>
               </div>
             </section>
@@ -278,7 +278,7 @@ export default function WeddingReceptionIdeasDestinationWeddingNearMumbaiTouchwo
                 <h2 className="tbw-h2">Book your reception at Touchwood Bliss</h2>
                 <p>
                   Share your date, guest count and ideas through the <a href="/contact#contactform">contact page</a> or on{" "}
-                  <a href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, we are planning a wedding reception and would like to know more about Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">WhatsApp</a>. Browse the <a href="/gallery">photo gallery</a> for more ideas.
+                  <a href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, we are planning a wedding reception and would like to know more about Touchwood Bliss. Kindly connect - Thanks" target="_blank" rel="noreferrer">WhatsApp</a>. Browse the <a href="/gallery">photo gallery</a> for more ideas.
                 </p>
                 <p>
                   Touchwood Bliss Resort, Plot No. 44, Survey No. 59/3A, Pimpri Pada, Bhavali Dam Road,
@@ -315,7 +315,7 @@ export default function WeddingReceptionIdeasDestinationWeddingNearMumbaiTouchwo
 
           <div className="whatsapp">
             <a
-              href="https://api.whatsapp.com/send?phone=917030060422&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
+              href="https://api.whatsapp.com/send?phone=917030060902&text=Hi, I would like to discuss further on the services offered by your Resort. Kindly Connect - Thanks"
               target="_blank"
               rel="noreferrer"
             >
