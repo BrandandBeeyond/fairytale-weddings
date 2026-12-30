@@ -107,15 +107,14 @@ export default function IndexPage() {
                   </div>
                   <div className="image-wrapper">
                     <picture>
-                      <source srcSet="/assets/img/2.webp" type="image/webp" />
-                      <source srcSet="/assets/img/2.webp" type="image/jpeg" />
+                      <source srcSet="/assets/img/banners/hero-pink-mandap.webp" type="image/webp" />
                       <img
                         decoding="async"
-                        src="/assets/img/2.webp"
+                        src="/assets/img/banners/hero-pink-mandap.webp"
                         className="w-100 h-100"
                         loading="eager"
                         fetchPriority="high"
-                        alt="Haldibanner"
+                        alt="A couple under a pastel floral mandap with mountain views at Touchwood Bliss"
                       />
                     </picture>
                   </div>
@@ -127,14 +126,13 @@ export default function IndexPage() {
                   </div>
                   <div className="image-wrapper">
                     <picture>
-                      <source srcSet="/assets/img/1.webp" type="image/webp" />
-                      <source srcSet="/assets/img/1.webp" type="image/jpeg" />
+                      <source srcSet="/assets/img/banners/hero-colour-smoke.webp" type="image/webp" />
                       <img
                         decoding="async"
-                        src="/assets/img/1.webp"
+                        src="/assets/img/banners/hero-colour-smoke.webp"
                         className="w-100 h-100"
                         loading="eager"
-                        alt="Haldibanner"
+                        alt="A couple celebrating under a floral mandap with colour smoke at Touchwood Bliss"
                       />
                     </picture>
                   </div>
@@ -146,14 +144,13 @@ export default function IndexPage() {
                   </div>
                   <div className="image-wrapper">
                     <picture>
-                      <source srcSet="/assets/img/3.webp" type="image/webp" />
-                      <source srcSet="/assets/img/3.webp" type="image/jpeg" />
+                      <source srcSet="/assets/img/banners/hero-petal-couple.webp" type="image/webp" />
                       <img
                         decoding="async"
-                        src="/assets/img/3.webp"
+                        src="/assets/img/banners/hero-petal-couple.webp"
                         className="w-100 h-100"
                         loading="eager"
-                        alt="Haldibanner"
+                        alt="A couple sharing a moment under a petal shower at a Touchwood Bliss wedding"
                       />
                     </picture>
                   </div>
@@ -165,13 +162,13 @@ export default function IndexPage() {
                   </div>
                   <div className="image-wrapper">
                     <picture>
-                      <source srcSet="/assets/img/banners/anjsudmusic.jpg" type="image/jpeg" />
+                      <source srcSet="/assets/img/banners/hero-pool-couple.webp" type="image/webp" />
                       <img
                         decoding="async"
-                        src="/assets/img/banners/anjsudmusic.jpg"
+                        src="/assets/img/banners/hero-pool-couple.webp"
                         className="w-100 h-100"
                         loading="eager"
-                        alt="Anjsud Music"
+                        alt="A couple posing by the pool with hills behind at Touchwood Bliss"
                       />
                     </picture>
                   </div>
