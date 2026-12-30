@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/barat_swagat/baarat8.webp" alt="Wedding Photography Tips: Best Light and Shots at a Destination Wedding" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Wedding Photography Tips: Best Light and Shots at a Destination Wedding</h5>
+                      <p className="card-text text-muted">Wedding photography tips for a destination wedding near Mumbai: morning, golden hour and night light, must-have shots and timings at Touchwood Bliss.</p>
+                      <a href="/wedding-photography-tips-golden-hour-destination-wedding-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/wedding/wedding11.webp" alt="How to Keep Wedding Guests Happy at a Destination Wedding" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">How to Keep Wedding Guests Happy at a Destination Wedding</h5>

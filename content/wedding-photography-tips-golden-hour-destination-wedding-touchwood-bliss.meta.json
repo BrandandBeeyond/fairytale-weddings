@@ -1,0 +1,69 @@
+{
+  "title": "Wedding Photography Tips Near Mumbai | Touchwood Bliss",
+  "description": "Wedding photography tips for a destination wedding near Mumbai: morning, golden hour and night light, must-have shots and timings at Touchwood Bliss.",
+  "keywords": "wedding photography tips, golden hour wedding photos, wedding shot list, destination wedding photography, destination wedding near Mumbai, wedding resort in Igatpuri, Touchwood Bliss Weddings",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/wedding-photography-tips-golden-hour-destination-wedding-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Wedding Photography Tips: Best Light and Shots at a Destination Wedding",
+    "description": "Wedding photography tips for a destination wedding near Mumbai: morning, golden hour and night light, must-have shots and timings at Touchwood Bliss.",
+    "url": "https://touchwoodblissweddings.com/wedding-photography-tips-golden-hour-destination-wedding-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-30T13:00:00+05:30",
+    "modifiedTime": "2026-12-30T13:00:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "wedding photography",
+      "golden hour",
+      "shot list",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/gallery/barat_swagat/baarat8.webp",
+        "width": 1400,
+        "height": 933,
+        "alt": "A bride in a red lehenga walking towards the groom in warm light"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Wedding Photography Tips Near Mumbai | Touchwood Bliss",
+    "description": "Wedding photography tips for a destination wedding near Mumbai: morning, golden hour and night light, must-have shots and timings at Touchwood Bliss.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/gallery/barat_swagat/baarat8.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
