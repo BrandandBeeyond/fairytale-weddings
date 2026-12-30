@@ -90,6 +90,15 @@ export default function GalleryPage() {
                                 alt=""
                               />
                             </div>
+                            <div className="box-left" id="box3">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/barat_swagat/baarat7.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple standing in festive outfits with the hills of Igatpuri behind"
+                              />
+                            </div>
                           </div>
                           <div className="col-lg-6 col-6">
                             <div className="box-right" id="box1">
@@ -117,6 +126,24 @@ export default function GalleryPage() {
                                 src="/assets/img/gallery/barat_swagat/baarat5.webp"
                                 className="img-fluid object-fit-cover h-100 w-100"
                                 alt=""
+                              />
+                            </div>
+                            <div className="box-right" id="box4">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/barat_swagat/baarat8.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A bride in a red lehenga walking towards the groom at Touchwood Bliss"
+                              />
+                            </div>
+                            <div className="box-right" id="box5">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/barat_swagat/baarat9.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple celebrating under a floral mandap with colour smoke"
                               />
                             </div>
                           </div>
@@ -232,6 +259,15 @@ export default function GalleryPage() {
                                 alt=""
                               />
                             </div>
+                            <div className="box-left" id="box3">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/sangeet/sangeet6.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple posing beside the pool with hills behind"
+                              />
+                            </div>
                           </div>
                           <div className="col-lg-6 col-6">
                             <div className="box-right" id="box1">
@@ -294,6 +330,15 @@ export default function GalleryPage() {
                                 alt=""
                               />
                             </div>
+                            <div className="box-left" id="box4">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/wedding/wedding10.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple sharing a petal-shower moment under a floral mandap"
+                              />
+                            </div>
                           </div>
                           <div className="col-lg-6 col-6">
                             <div className="box-right" id="box1">
@@ -332,6 +377,15 @@ export default function GalleryPage() {
                                 alt=""
                               />
                             </div>
+                            <div className="box-right" id="box5">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/wedding/wedding11.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple walking down a flower rangoli aisle with family around"
+                              />
+                            </div>
                           </div>
                         </div>
                       </div>
@@ -363,6 +417,15 @@ export default function GalleryPage() {
                                 src="/assets/img/gallery/reception/rec3.webp"
                                 className="img-fluid object-fit-cover h-100 w-100"
                                 alt=""
+                              />
+                            </div>
+                            <div className="box-left" id="box4">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/reception/rec9.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple raising hands under lotus pillars with a petal shower at night"
                               />
                             </div>
                           </div>
@@ -401,6 +464,15 @@ export default function GalleryPage() {
                                 src="/assets/img/gallery/reception/rec8.webp"
                                 className="img-fluid object-fit-cover h-100 w-100"
                                 alt=""
+                              />
+                            </div>
+                            <div className="box-right" id="box5">
+                              <img
+                                decoding="async"
+                                loading="lazy"
+                                src="/assets/img/gallery/reception/rec10.webp"
+                                className="img-fluid object-fit-cover h-100 w-100"
+                                alt="A couple under a pastel floral mandap with mountain views"
                               />
                             </div>
                           </div>

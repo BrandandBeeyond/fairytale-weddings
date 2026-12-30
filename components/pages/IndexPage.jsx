@@ -126,13 +126,13 @@ export default function IndexPage() {
                   </div>
                   <div className="image-wrapper">
                     <picture>
-                      <source srcSet="/assets/img/banners/hero-colour-smoke.webp" type="image/webp" />
+                      <source srcSet="/assets/img/banners/hero-night-mandap.webp" type="image/webp" />
                       <img
                         decoding="async"
-                        src="/assets/img/banners/hero-colour-smoke.webp"
+                        src="/assets/img/banners/hero-night-mandap.webp"
                         className="w-100 h-100"
                         loading="eager"
-                        alt="A couple celebrating under a floral mandap with colour smoke at Touchwood Bliss"
+                        alt="A couple under a lotus-pillar mandap with a petal shower at night at Touchwood Bliss"
                       />
                     </picture>
                   </div>
