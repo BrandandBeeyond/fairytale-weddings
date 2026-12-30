@@ -59,6 +59,7 @@ import PreWeddingPhotoshootLocationsIgatpuriTouchwoodBlissPage from "./PreWeddin
 import HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage from "./HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage";
 import WeddingReceptionIdeasDestinationWeddingNearMumbaiTouchwoodBlissPage from "./WeddingReceptionIdeasDestinationWeddingNearMumbaiTouchwoodBlissPage";
 import EngagementRingCeremonyProposalIdeasNearMumbaiTouchwoodBlissPage from "./EngagementRingCeremonyProposalIdeasNearMumbaiTouchwoodBlissPage";
+import KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage from "./KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -117,4 +118,5 @@ export const PAGE_COMPONENTS = {
   "hindu-wedding-dates-2027-shubh-vivah-muhurat-touchwood-bliss": HinduWeddingDates2027ShubhVivahMuhuratTouchwoodBlissPage,
   "wedding-reception-ideas-destination-wedding-near-mumbai-touchwood-bliss": WeddingReceptionIdeasDestinationWeddingNearMumbaiTouchwoodBlissPage,
   "engagement-ring-ceremony-proposal-ideas-near-mumbai-touchwood-bliss": EngagementRingCeremonyProposalIdeasNearMumbaiTouchwoodBlissPage,
+  "keep-wedding-guests-happy-destination-wedding-near-mumbai-touchwood-bliss": KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage,
 };

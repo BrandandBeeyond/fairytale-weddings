@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/wedding/wedding11.webp" alt="How to Keep Wedding Guests Happy at a Destination Wedding" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">How to Keep Wedding Guests Happy at a Destination Wedding</h5>
+                      <p className="card-text text-muted">Guest hospitality ideas for a destination wedding near Mumbai: elders, kids, outstation friends, welcome kits and rooms, planned at Touchwood Bliss.</p>
+                      <a href="/keep-wedding-guests-happy-destination-wedding-near-mumbai-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/blogs/pink-aisle.webp" alt="Engagement, Ring Ceremony and Proposal Ideas Near Mumbai" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Engagement, Ring Ceremony and Proposal Ideas Near Mumbai</h5>
