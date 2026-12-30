@@ -877,6 +877,134 @@ export default function IndexPage() {
                         />
                       </a>
                     </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/barat_swagat/baarat7.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/barat_swagat/baarat7.webp"
+                          className="img-fluid"
+                          alt="A couple in festive outfits with the Igatpuri hills behind"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/barat_swagat/baarat8.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/barat_swagat/baarat8.webp"
+                          className="img-fluid"
+                          alt="A bride in a red lehenga walking towards the groom"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/barat_swagat/baarat9.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/barat_swagat/baarat9.webp"
+                          className="img-fluid"
+                          alt="A couple celebrating under a floral mandap with colour smoke"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/sangeet/sangeet6.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/sangeet/sangeet6.webp"
+                          className="img-fluid"
+                          alt="A couple posing by the pool with hills behind"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/wedding/wedding10.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/wedding/wedding10.webp"
+                          className="img-fluid"
+                          alt="A couple in a petal shower under a floral mandap"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/wedding/wedding11.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/wedding/wedding11.webp"
+                          className="img-fluid"
+                          alt="A couple walking down a flower rangoli aisle with family"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/reception/rec9.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/reception/rec9.webp"
+                          className="img-fluid"
+                          alt="A couple under lotus pillars with a petal shower at night"
+                        />
+                      </a>
+                    </div>
+                    <div className="col-lg-3 col-md-4 col-6">
+                      <a
+                        href="#"
+                        className="gallery-item d-block position-relative"
+                        data-type="image"
+                        data-src="/assets/img/gallery/reception/rec10.webp"
+                      >
+                        <img
+                          decoding="async"
+                          loading="lazy"
+                          src="/assets/img/gallery/reception/rec10.webp"
+                          className="img-fluid"
+                          alt="A couple under a pastel floral mandap with mountain views"
+                        />
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
