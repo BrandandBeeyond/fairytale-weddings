@@ -1,0 +1,69 @@
+{
+  "title": "Wedding Day Schedule and Timeline | Touchwood Bliss",
+  "description": "A sample hour-by-hour wedding day schedule for a destination wedding near Mumbai, from morning prep to the reception, planned at Touchwood Bliss.",
+  "keywords": "wedding day schedule, wedding day timeline, wedding run sheet, destination wedding schedule, destination wedding near Mumbai, wedding resort in Igatpuri, Touchwood Bliss Weddings",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/wedding-day-schedule-hour-by-hour-timeline-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Wedding Day Schedule: Hour-by-Hour Timeline at a Destination Wedding",
+    "description": "A sample hour-by-hour wedding day schedule for a destination wedding near Mumbai, from morning prep to the reception, planned at Touchwood Bliss.",
+    "url": "https://touchwoodblissweddings.com/wedding-day-schedule-hour-by-hour-timeline-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2026-12-31T12:00:00+05:30",
+    "modifiedTime": "2026-12-31T12:00:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "wedding schedule",
+      "wedding timeline",
+      "destination wedding",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/gallery/wedding/wedding10.webp",
+        "width": 1400,
+        "height": 933,
+        "alt": "A couple sharing a moment in a petal shower under a floral mandap"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Wedding Day Schedule and Timeline | Touchwood Bliss",
+    "description": "A sample hour-by-hour wedding day schedule for a destination wedding near Mumbai, from morning prep to the reception, planned at Touchwood Bliss.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/gallery/wedding/wedding10.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
