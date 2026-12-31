@@ -62,6 +62,7 @@ import EngagementRingCeremonyProposalIdeasNearMumbaiTouchwoodBlissPage from "./E
 import KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage from "./KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage";
 import WeddingPhotographyTipsGoldenHourDestinationWeddingTouchwoodBlissPage from "./WeddingPhotographyTipsGoldenHourDestinationWeddingTouchwoodBlissPage";
 import WeddingDayScheduleHourByHourTimelineTouchwoodBlissPage from "./WeddingDayScheduleHourByHourTimelineTouchwoodBlissPage";
+import DestinationWeddingInvitationSaveTheDateGuideTouchwoodBlissPage from "./DestinationWeddingInvitationSaveTheDateGuideTouchwoodBlissPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -123,4 +124,5 @@ export const PAGE_COMPONENTS = {
   "keep-wedding-guests-happy-destination-wedding-near-mumbai-touchwood-bliss": KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage,
   "wedding-photography-tips-golden-hour-destination-wedding-touchwood-bliss": WeddingPhotographyTipsGoldenHourDestinationWeddingTouchwoodBlissPage,
   "wedding-day-schedule-hour-by-hour-timeline-touchwood-bliss": WeddingDayScheduleHourByHourTimelineTouchwoodBlissPage,
+  "destination-wedding-invitation-save-the-date-guide-touchwood-bliss": DestinationWeddingInvitationSaveTheDateGuideTouchwoodBlissPage,
 };

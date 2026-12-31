@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/reception/rec10.webp" alt="Destination Wedding Invitations: Save the Date Guide and What to Include" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Destination Wedding Invitations: Save the Date Guide and What to Include</h5>
+                      <p className="card-text text-muted">What to put in a destination wedding invitation and save the date near Mumbai: stay, travel, dress code and when to send, with tips from Touchwood Bliss.</p>
+                      <a href="/destination-wedding-invitation-save-the-date-guide-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/wedding/wedding10.webp" alt="Wedding Day Schedule: Hour-by-Hour Timeline at a Destination Wedding" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Wedding Day Schedule: Hour-by-Hour Timeline at a Destination Wedding</h5>
