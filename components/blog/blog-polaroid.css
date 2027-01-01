@@ -1,0 +1,17 @@
+/* tilted polaroid idea cards (scoped to .tbw-blog) */
+.tbw-blog .tbw-pol{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 26px;max-width:1120px;margin:0 auto;padding:10px 24px}
+.tbw-blog .tbw-po{background:#fff;padding:14px 14px 20px;border-radius:6px;box-shadow:0 16px 34px rgba(43,34,48,.18);rotate:var(--r,-2deg);transition:rotate .4s,transform .4s,box-shadow .4s}
+.tbw-blog .tbw-po:nth-child(3n+1){--r:-2.2deg}
+.tbw-blog .tbw-po:nth-child(3n+2){--r:1.6deg;margin-top:14px}
+.tbw-blog .tbw-po:nth-child(3n){--r:-1deg}
+.tbw-blog .tbw-po:hover{rotate:0deg;box-shadow:0 24px 44px rgba(43,34,48,.24)}
+.tbw-blog .tbw-po img{width:100%;height:260px;object-fit:cover;display:block;border-radius:2px}
+.tbw-blog .tbw-po h3{margin:16px 4px 6px;font-size:21px;font-family:Georgia,serif;font-style:italic;font-weight:400;color:#7a2e3f}
+.tbw-blog .tbw-po p{margin:0 4px;font-size:15px;line-height:1.55;color:#5a5062}
+.tbw-blog .tbw-po span{display:inline-block;margin:12px 4px 2px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#a77a33;font-weight:700}
+.tbw-blog .tbw-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:1040px;margin:0 auto;padding:0 20px}
+.tbw-blog .tbw-note{background:#fff7c9;border-radius:4px 4px 16px 4px;padding:20px 18px;box-shadow:0 10px 22px rgba(120,100,20,.18);rotate:-1deg;font-size:15.5px;line-height:1.5;color:#5b4d1c}
+.tbw-blog .tbw-note:nth-child(even){rotate:1.4deg;background:#ffe3ec;color:#6b2f45;box-shadow:0 10px 22px rgba(150,60,90,.16)}
+.tbw-blog .tbw-note b{display:block;margin-bottom:4px;font-size:17px}
+@media (max-width:960px){.tbw-blog .tbw-pol{grid-template-columns:1fr 1fr}.tbw-blog .tbw-po:nth-child(3n+2){margin-top:0}}
+@media (max-width:580px){.tbw-blog .tbw-pol{grid-template-columns:1fr;padding:10px 28px}.tbw-blog .tbw-po img{height:240px}}

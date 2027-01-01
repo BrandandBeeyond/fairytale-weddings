@@ -63,6 +63,7 @@ import KeepWeddingGuestsHappyDestinationWeddingNearMumbaiTouchwoodBlissPage from
 import WeddingPhotographyTipsGoldenHourDestinationWeddingTouchwoodBlissPage from "./WeddingPhotographyTipsGoldenHourDestinationWeddingTouchwoodBlissPage";
 import WeddingDayScheduleHourByHourTimelineTouchwoodBlissPage from "./WeddingDayScheduleHourByHourTimelineTouchwoodBlissPage";
 import DestinationWeddingInvitationSaveTheDateGuideTouchwoodBlissPage from "./DestinationWeddingInvitationSaveTheDateGuideTouchwoodBlissPage";
+import PersonaliseYourDestinationWeddingIdeasTouchwoodBlissPage from "./PersonaliseYourDestinationWeddingIdeasTouchwoodBlissPage";
 export const PAGE_COMPONENTS = {
   "2026-hindu-wedding-dates-with-shubh-muhurat": P2026HinduWeddingDatesWithShubhMuhuratPage,
   "about": AboutPage,
@@ -125,4 +126,5 @@ export const PAGE_COMPONENTS = {
   "wedding-photography-tips-golden-hour-destination-wedding-touchwood-bliss": WeddingPhotographyTipsGoldenHourDestinationWeddingTouchwoodBlissPage,
   "wedding-day-schedule-hour-by-hour-timeline-touchwood-bliss": WeddingDayScheduleHourByHourTimelineTouchwoodBlissPage,
   "destination-wedding-invitation-save-the-date-guide-touchwood-bliss": DestinationWeddingInvitationSaveTheDateGuideTouchwoodBlissPage,
+  "personalise-your-destination-wedding-ideas-touchwood-bliss": PersonaliseYourDestinationWeddingIdeasTouchwoodBlissPage,
 };

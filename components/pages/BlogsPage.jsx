@@ -18,6 +18,16 @@ export default function BlogsPage() {
               <div className="row mt-5" id="blog-grid">
                 <div className="col-lg-4 col-md-6 mb-4">
                   <div className="card shadow bg-transparent rounded-4 border-0 h-100">
+                    <img src="/assets/img/gallery/barat_swagat/baarat7.webp" alt="Personalise Your Destination Wedding: Ideas That Feel Like You" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
+                    <div className="card-body">
+                      <h5 className="card-title">Personalise Your Destination Wedding: Ideas That Feel Like You</h5>
+                      <p className="card-text text-muted">Personalised destination wedding ideas near Mumbai: your story, vows, playlist, notes and small details that make the day yours, at Touchwood Bliss.</p>
+                      <a href="/personalise-your-destination-wedding-ideas-touchwood-bliss" className="btn sendform-btn">Read More</a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4 col-md-6 mb-4">
+                  <div className="card shadow bg-transparent rounded-4 border-0 h-100">
                     <img src="/assets/img/gallery/reception/rec10.webp" alt="Destination Wedding Invitations: Save the Date Guide and What to Include" className="card-img-top object-fit-cover" style={{ height: "300px" }} loading="lazy" />
                     <div className="card-body">
                       <h5 className="card-title">Destination Wedding Invitations: Save the Date Guide and What to Include</h5>

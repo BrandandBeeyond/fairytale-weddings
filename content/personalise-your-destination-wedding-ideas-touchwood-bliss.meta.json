@@ -1,0 +1,69 @@
+{
+  "title": "Personalised Destination Wedding Ideas | Touchwood Bliss",
+  "description": "Personalised destination wedding ideas near Mumbai: your story, vows, playlist, notes and small details that make the day yours, at Touchwood Bliss.",
+  "keywords": "personalised wedding ideas, unique wedding ideas, custom wedding details, destination wedding near Mumbai, wedding resort in Igatpuri, Touchwood Bliss Weddings, Touchwood Bliss Igatpuri",
+  "authors": [
+    {
+      "name": "Touchwood Bliss Weddings",
+      "url": "https://touchwoodblissweddings.com"
+    }
+  ],
+  "publisher": "Touchwood Bliss Weddings",
+  "alternates": {
+    "canonical": "https://touchwoodblissweddings.com/personalise-your-destination-wedding-ideas-touchwood-bliss"
+  },
+  "robots": {
+    "index": true,
+    "follow": true,
+    "googleBot": {
+      "index": true,
+      "follow": true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  "openGraph": {
+    "title": "Personalise Your Destination Wedding: Ideas That Feel Like You",
+    "description": "Personalised destination wedding ideas near Mumbai: your story, vows, playlist, notes and small details that make the day yours, at Touchwood Bliss.",
+    "url": "https://touchwoodblissweddings.com/personalise-your-destination-wedding-ideas-touchwood-bliss",
+    "type": "article",
+    "siteName": "Touchwood Bliss Weddings",
+    "locale": "en_IN",
+    "publishedTime": "2027-01-01T17:30:00+05:30",
+    "modifiedTime": "2027-01-01T17:30:00+05:30",
+    "authors": [
+      "Touchwood Bliss Weddings"
+    ],
+    "section": "Destination Wedding Guides",
+    "tags": [
+      "personalised wedding",
+      "wedding ideas",
+      "destination wedding",
+      "Touchwood Bliss",
+      "Igatpuri"
+    ],
+    "images": [
+      {
+        "url": "https://touchwoodblissweddings.com/assets/img/gallery/barat_swagat/baarat7.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "A couple in festive outfits with the Igatpuri hills behind"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Personalised Destination Wedding Ideas | Touchwood Bliss",
+    "description": "Personalised destination wedding ideas near Mumbai: your story, vows, playlist, notes and small details that make the day yours, at Touchwood Bliss.",
+    "images": [
+      "https://touchwoodblissweddings.com/assets/img/gallery/barat_swagat/baarat7.webp"
+    ]
+  },
+  "other": {
+    "geo.region": "IN-MH",
+    "geo.placename": "Igatpuri",
+    "geo.position": "19.7005;73.5626",
+    "article:section": "Destination Wedding Guides"
+  }
+}
